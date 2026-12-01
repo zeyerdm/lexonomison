@@ -247,3 +247,24 @@
     document.querySelectorAll('.blog-list .post').forEach(p => { p.hidden = !!b.dataset.cat && p.dataset.cat !== b.dataset.cat; });
   }));
 })();
+
+/* Meslek bölümü: mobilde açılır liste (masaüstünde sekmeler aynen çalışır) */
+(() => {
+  const sec = document.getElementById('meslekler'); if (!sec) return;
+  const tabs = [...sec.querySelectorAll('[data-tab]')];
+  const items = [...sec.querySelectorAll('.meslek[data-pane]')];
+  items.forEach((a, i) => {
+    const name = (tabs.find(t => t.dataset.tab === a.dataset.pane) || {}).textContent || '';
+    const img = a.querySelector('.meslek-photo img');
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'meslek-acc'; b.setAttribute('aria-expanded', i === 0);
+    b.innerHTML = `${img ? `<img src="${img.getAttribute('src')}" alt="" loading="lazy">` : ''}<span>${name}</span>`;
+    a.prepend(b);
+    if (i === 0) a.classList.add('open');
+    b.addEventListener('click', () => {
+      const open = !a.classList.contains('open');
+      items.forEach(x => { x.classList.remove('open'); x.querySelector('.meslek-acc').setAttribute('aria-expanded', 'false'); });
+      if (open) { a.classList.add('open'); b.setAttribute('aria-expanded', 'true'); if (a.getBoundingClientRect().top < 70) a.scrollIntoView({ block: 'start' }); }
+    });
+  });
+})();
