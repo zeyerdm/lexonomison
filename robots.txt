@@ -3,7 +3,6 @@ User-agent: *
 Allow: /
 Disallow: /giris/
 Disallow: /kayit/
-Disallow: /tools/
 
 User-agent: GPTBot
 Allow: /
