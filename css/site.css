@@ -511,3 +511,6 @@ a.post:hover .post-cover img { transform: scale(1.04); }
 .doc-cover.gen > span { position: absolute; left: clamp(1.4rem, 4vw, 3rem); bottom: clamp(1.2rem, 3vw, 2.4rem); max-width: 70%; font-family: "Playfair Display", Georgia, serif; font-size: clamp(1.5rem, 3.4vw, 2.8rem); line-height: 1.12; color: var(--navy); }
 .doc-cover.gen svg { position: absolute; right: 4%; top: 50%; width: clamp(120px, 22%, 280px); height: auto; translate: 0 -50%; color: var(--teal); opacity: .14; }
 @media (max-width: 760px) { .doc-cover.gen { aspect-ratio: 4 / 3; } .doc-cover.gen > span { max-width: none; right: 1.4rem; } }
+.post-by { font-size: .85rem; color: var(--muted); margin-top: -.2rem; }
+.post-by b { color: var(--ink); font-weight: 600; }
+.doc-cover { aspect-ratio: 21 / 8; }
