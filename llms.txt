@@ -19,7 +19,14 @@
 - [Paketler](https://zeyerdm.github.io/lexonomison/paketler/): fiyatlar ve kota karşılaştırması
 - [Sık sorulan sorular](https://zeyerdm.github.io/lexonomison/sss/)
 
+## Ücretsiz hesaplama araçları
+- [AAÜT 2026–2027 vekâlet ücreti hesaplama](https://zeyerdm.github.io/lexonomison/hesaplama/aaut-vekalet-ucreti-hesaplama.html)
+- [Yasal (kanuni) faiz hesaplama](https://zeyerdm.github.io/lexonomison/hesaplama/kanuni-faiz-hesaplama.html)
+- [Adli süre hesaplama: istinaf ve temyiz son günü](https://zeyerdm.github.io/lexonomison/hesaplama/adli-sure-hesaplama.html)
+- [Karar ve ilam harcı hesaplama](https://zeyerdm.github.io/lexonomison/hesaplama/harc-hesaplama.html)
+
 ## Blog
+Yazar: [Dr. Ömer Faruk BAYRAKCI](https://zeyerdm.github.io/lexonomison/yazar/omer-faruk-bayrakci.html)
 - [Hukuk Meslekleri ve Yapay Zeka](https://zeyerdm.github.io/lexonomison/blog/hukuk-meslekleri-ve-yapay-zeka.html): Yapay zekâ neden hukukçunun yerini dolduramaz, ama neden kullanılmalı? Hesap makinesi benzetmesi, olasılıksal modeller ve halüsinasyon riski üzerine bir değerlendirme. (Dr. Ömer Faruk BAYRAKCI, 2026-11-30)
 - [Hukuk Alanında Yapay Zekânın Kullanımında TBB'nin Belirlediği Etik İlkeler](https://zeyerdm.github.io/lexonomison/blog/tbb-yapay-zeka-etik-ilkeleri.html): TBB'nin &quot;Avukatlar İçin Yapay Zekâ Kullanımı Tavsiye Rehberi&quot;nde belirlenen etik ilkeler, uygulamaya yansımaları ve veri işleme mimarisiyle ilişkisi. (Dr. Ömer Faruk BAYRAKCI, 2026-11-27)
 - [Yerel Sunucularda Yapay Zekâ ve Veri İşleme: KVKK ve Sır Saklama Yükümlülüğü](https://zeyerdm.github.io/lexonomison/blog/yerel-sunucularda-yapay-zeka-ve-kvkk.html): Bulut tabanlı hizmetler ile yerel sunucularda çalışan açık kaynak büyük dil modellerinin KVKK m.9 ve Avukatlık Kanunu m.36 bakımından değerlendirilmesi. (Dr. Ömer Faruk BAYRAKCI, 2026-11-27)

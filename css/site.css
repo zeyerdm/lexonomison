@@ -524,3 +524,24 @@ a.post:hover .post-cover img { transform: scale(1.04); }
 .doc-cover.light::after, .post-cover.light::after { filter: none; opacity: .22;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='218 122 200 166' fill='none'%3E%3Ccircle cx='238' cy='249' r='13' fill='%232B7A8A'/%3E%3Ccircle cx='398' cy='250' r='13' fill='%232B7A8A'/%3E%3Cpath d='M262 245 C 270 241, 278 236, 285 233 C 320 216, 346 192, 353 162 C 357 143, 349 130, 338 137 C 322 148, 300 192, 293 226 C 288 252, 299 271, 323 275 C 342 279, 362 270, 378 257' stroke='%232B7A8A' stroke-width='13' stroke-linecap='round'/%3E%3C/svg%3E"); }
 .doc-cover.wm-left::after, .post-cover.wm-left::after { right: auto; left: 4%; }
+
+/* ---- Hesaplama araçları ve "Kısa cevap" kutuları ---- */
+.kisa { margin-top: 1.4rem; max-width: 860px; padding: 1.1rem 1.3rem; border-radius: var(--r-md); background: var(--teal-soft); border-left: 4px solid var(--teal); }
+.kisa b { display: block; font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; color: var(--teal-d); margin-bottom: .35rem; }
+.kisa p { color: var(--ink); font-size: 1.02rem; line-height: 1.65; }
+.calc-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(2rem, 5vw, 4rem); align-items: start; }
+.calc-layout > .panel-card { position: sticky; top: 92px; }
+.calc select { width: 100%; padding: .85rem 1rem; border-radius: 14px; border: 1px solid var(--line); background: var(--surface); font-size: 1rem; color: var(--ink); }
+.calc-table { width: 100%; border-collapse: collapse; margin-top: 1rem; font-size: .88rem; }
+.calc-table th, .calc-table td { padding: .55rem .4rem; border-bottom: 1px solid var(--line); text-align: left; }
+.calc-table td:last-child, .calc-table th:last-child { text-align: right; }
+.calc-table tr.t td { font-weight: 700; color: var(--ink); border-bottom: 0; }
+.calc-steps { margin: 1rem 0 0; padding-left: 1.2rem; display: grid; gap: .4rem; font-size: .9rem; color: var(--body); }
+.calc-warn { margin-top: 1rem; font-size: .8rem; color: var(--muted); line-height: 1.5; }
+.prose .faq { margin-top: .4rem; }
+.prose .faq details p { padding-bottom: 1.2rem; }
+@media (max-width: 960px) { .calc-layout { grid-template-columns: 1fr; } .calc-layout > .panel-card { position: static; } }
+.author-hero { display: flex; gap: clamp(1.2rem, 3vw, 2.2rem); align-items: center; }
+.author-mono { flex: none; width: clamp(84px, 10vw, 120px); aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, var(--teal), var(--navy)); color: #F7F6F2; font-family: "Playfair Display", Georgia, serif; font-size: clamp(1.6rem, 3vw, 2.3rem); letter-spacing: .04em; }
+.doc-meta a:hover b { color: var(--teal); }
+@media (max-width: 600px) { .author-hero { flex-direction: column; align-items: flex-start; } }

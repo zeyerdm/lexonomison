@@ -18,9 +18,9 @@ const ORG = {
   phone: '+90 850 840 32 43', phoneTxt: '0850 840 32 43', email: 'info@lexonomi.com', kep: 'inter.mundos@hs01.kep.tr', mersis: '0478123270700001',
   street: 'Kınıklı Mah. Hüseyin Yılmaz Cad. No: 67 İç Kapı No: 2, Pamukkale Teknoloji Geliştirme Bölgesi', city: 'Pamukkale', region: 'Denizli'
 };
-const AUTHORS = { 'Dr. Ömer Faruk BAYRAKCI': { name: 'Ömer Faruk Bayrakcı', prefix: 'Dr.' } };
+const AUTHORS = { 'Dr. Ömer Faruk BAYRAKCI': { name: 'Ömer Faruk Bayrakcı', prefix: 'Dr.', page: 'yazar/omer-faruk-bayrakci.html' } };
 const COVERS = { 'yerel-sunucularda-yapay-zeka-ve-kvkk': 'blog-kvkk-cover.jpg', 'hukuk-meslekleri-ve-yapay-zeka': 'blog-yapay-zeka-cover.jpg', 'tbb-yapay-zeka-etik-ilkeleri': 'blog-tbb-cover.jpg' };
-const SECTION = { moduller: 'Modüller', neden: 'Neden Lexonomi', panel: 'Hesap Paneli', paketler: 'Paketler', blog: 'Blog', sss: 'Sık Sorulan Sorular', iletisim: 'İletişim', sozlesmeler: 'Sözleşmeler', giris: 'Giriş Yap', kayit: 'Hesap Oluştur' };
+const SECTION = { moduller: 'Modüller', neden: 'Neden Lexonomi', panel: 'Hesap Paneli', paketler: 'Paketler', blog: 'Blog', sss: 'Sık Sorulan Sorular', iletisim: 'İletişim', sozlesmeler: 'Sözleşmeler', giris: 'Giriş Yap', kayit: 'Hesap Oluştur', hesaplama: 'Hesaplama Araçları', yazar: 'Yazarlar' };
 const AYLAR = { ocak: '01', şubat: '02', mart: '03', nisan: '04', mayıs: '05', haziran: '06', temmuz: '07', ağustos: '08', eylül: '09', ekim: '10', kasım: '11', aralık: '12' };
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -69,7 +69,7 @@ const footer = root => `
       <div><h4>Ürün</h4><ul>
         <li><a href="${root}moduller/index.html">Modüller</a></li><li><a href="${root}panel/index.html">Hesap Paneli</a></li><li><a href="${root}paketler/index.html">Paketler</a></li><li><a href="${root}neden/index.html">Neden Lexonomi</a></li></ul></div>
       <div><h4>Kaynaklar</h4><ul>
-        <li><a href="${root}blog/index.html">Blog</a></li><li><a href="${root}sss/index.html">Sık sorulan sorular</a></li><li><a href="${root}iletisim/index.html">İletişim</a></li></ul></div>
+        <li><a href="${root}blog/index.html">Blog</a></li><li><a href="${root}hesaplama/index.html">Ücretsiz hesaplama araçları</a></li><li><a href="${root}sss/index.html">Sık sorulan sorular</a></li><li><a href="${root}iletisim/index.html">İletişim</a></li></ul></div>
       <div><h4>Yasal</h4><ul>
         <li><a href="${root}sozlesmeler/kullanici-sozlesmesi.html">Kullanıcı Sözleşmesi</a></li>
         <li><a href="${root}sozlesmeler/aydinlatma-metni.html">Aydınlatma Metni</a></li>
@@ -137,10 +137,15 @@ for (const rel of pages) {
     graph.push({
       '@type': 'BlogPosting', '@id': url + '#yazi', headline: h1, description: desc, inLanguage: 'tr', url, mainEntityOfPage: url,
       image: { '@type': 'ImageObject', url: image, width: imgW, height: imgH }, datePublished: iso, dateModified: iso, articleSection: cat,
-      author: { '@type': 'Person', name: a.name, honorificPrefix: a.prefix },
+      author: { '@type': 'Person', name: a.name, honorificPrefix: a.prefix, url: a.page ? urlOf(a.page) : undefined },
       publisher: { '@type': 'Organization', name: 'Lexonomi', legalName: ORG.legal, url: BASE, logo: { '@type': 'ImageObject', url: BASE + 'assets/opengraph-image.png' } }
     });
     posts.push({ rel, url, h1, desc, iso, author: authorTxt, cat });
+  } else if (rel.startsWith('yazar/')) {
+    const a = Object.values(AUTHORS).find(x => x.page === rel) || {};
+    graph.push({ '@type': 'ProfilePage', url, mainEntity: { '@type': 'Person', name: a.name, honorificPrefix: a.prefix, url, worksFor: { '@type': 'Organization', name: 'Lexonomi', url: BASE } } });
+  } else if (rel.startsWith('hesaplama/') && slug !== 'index') {
+    graph.push({ '@type': 'WebApplication', name: h1, url, applicationCategory: 'BusinessApplication', operatingSystem: 'Web', inLanguage: 'tr', isAccessibleForFree: true, offers: { '@type': 'Offer', price: 0, priceCurrency: 'TRY' }, publisher: { '@type': 'Organization', name: 'Lexonomi', url: BASE } });
   } else if (rel === 'sss/index.html') {
     const qa = [...c.matchAll(/<details[^>]*>\s*<summary>([\s\S]*?)<\/summary>\s*<p>([\s\S]*?)<\/p>/g)].map(m => ({ '@type': 'Question', name: txt(m[1]), acceptedAnswer: { '@type': 'Answer', text: txt(m[2]) } }));
     graph.push({ '@type': 'FAQPage', mainEntity: qa });
@@ -153,6 +158,10 @@ for (const rel of pages) {
     graph.push({ '@type': 'WebPage', name: h1, url, inLanguage: 'tr', dateModified: modified, publisher: { '@type': 'Organization', name: ORG.legal, url: BASE } });
   }
 
+  if (rel !== 'sss/index.html' && /class="faq"/.test(c)) {
+    const qa = [...c.matchAll(/<details[^>]*>\s*<summary>([\s\S]*?)<\/summary>\s*<p>([\s\S]*?)<\/p>/g)].map(m => ({ '@type': 'Question', name: txt(m[1]), acceptedAnswer: { '@type': 'Answer', text: txt(m[2]) } }));
+    if (qa.length) graph.push({ '@type': 'FAQPage', mainEntity: qa });
+  }
   const seo = `
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="${type}">
@@ -178,7 +187,7 @@ for (const rel of pages) {
   c = putBlock(c, 'footer', footer(root), (s, b) => s.replace('<div id="ftr"></div>', b));
   fs.writeFileSync(file, c);
 
-  if (!noindex) sitemap.push({ url, lastmod: modified, pri: rel === 'index.html' ? '1.0' : isPost ? '0.8' : rel.startsWith('sozlesmeler/') ? '0.3' : '0.7' });
+  if (!noindex) sitemap.push({ url, lastmod: modified, pri: rel === 'index.html' ? '1.0' : isPost || rel.startsWith('hesaplama/') ? '0.8' : rel.startsWith('sozlesmeler/') ? '0.3' : '0.7' });
   report.push(`${rel.padEnd(52)} ${noindex ? 'noindex' : 'index  '} ${desc ? '' : '⚠ açıklama yok'}`);
 }
 
@@ -234,7 +243,14 @@ fs.writeFileSync(path.join(SITE, 'llms.txt'), `# Lexonomi
 - [Paketler](${L('paketler/')}): fiyatlar ve kota karşılaştırması
 - [Sık sorulan sorular](${L('sss/')})
 
+## Ücretsiz hesaplama araçları
+- [AAÜT 2026–2027 vekâlet ücreti hesaplama](${L('hesaplama/aaut-vekalet-ucreti-hesaplama.html')})
+- [Yasal (kanuni) faiz hesaplama](${L('hesaplama/kanuni-faiz-hesaplama.html')})
+- [Adli süre hesaplama: istinaf ve temyiz son günü](${L('hesaplama/adli-sure-hesaplama.html')})
+- [Karar ve ilam harcı hesaplama](${L('hesaplama/harc-hesaplama.html')})
+
 ## Blog
+Yazar: [Dr. Ömer Faruk BAYRAKCI](${L('yazar/omer-faruk-bayrakci.html')})
 ${posts.map(p => `- [${p.h1}](${p.url}): ${p.desc} (${p.author}, ${p.iso})`).join('\n')}
 
 ## Yasal
