@@ -45,14 +45,14 @@
       <a class="brand" href="${root}index.html" aria-label="Lexonomi ana sayfa"><svg><use href="#lx"/></svg><span>LEXONOMI</span></a>
       <nav aria-label="Ana menü">${navLinks}</nav>
       <div class="top-actions">
-        <a class="btn btn-text btn-sm hide-m" href="${APP}">Giriş Yap</a>
-        <a class="btn btn-primary btn-sm hide-m" href="${APP}">Hesap Oluştur</a>
+        <a class="btn btn-text btn-sm hide-m" href="${root}giris/index.html">Giriş Yap</a>
+        <a class="btn btn-primary btn-sm hide-m" href="${root}kayit/index.html">Hesap Oluştur</a>
         <button class="burger" id="burger" aria-label="Menü" aria-expanded="false" aria-controls="drawer"><svg><use href="#i-menu"/></svg></button>
       </div>
     </div>
     <div class="drawer" id="drawer" hidden>${navLinks}
-      <a class="btn btn-outline" href="${APP}">Giriş Yap</a>
-      <a class="btn btn-primary" href="${APP}">Hesap Oluştur</a>
+      <a class="btn btn-outline" href="${root}giris/index.html">Giriş Yap</a>
+      <a class="btn btn-primary" href="${root}kayit/index.html">Hesap Oluştur</a>
     </div>
   </header>`;
 
@@ -192,4 +192,48 @@
   const links = [...document.querySelectorAll('.doc-toc nav a')]; if (!links.length || !('IntersectionObserver' in window)) return;
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id)); }), { rootMargin: '-20% 0px -70% 0px' });
   links.forEach(a => { const t = document.getElementById(a.getAttribute('href').slice(1)); if (t) io.observe(t); });
+})();
+
+/* Giriş / Hesap oluştur formları (arayüz; hesap işlemleri uygulamayla entegre edilecek) */
+(() => {
+  document.querySelectorAll('.pw-btn').forEach(b => b.addEventListener('click', () => {
+    const i = b.previousElementSibling, show = i.type === 'password';
+    i.type = show ? 'text' : 'password'; b.textContent = show ? 'Gizle' : 'Göster';
+    b.setAttribute('aria-label', show ? 'Şifreyi gizle' : 'Şifreyi göster');
+  }));
+
+  const PLANS = { temel: 'Temel', uzman: 'Uzman', pro: 'Profesyonel' };
+  const plan = new URLSearchParams(location.search).get('paket');
+  const pn = document.getElementById('planNote');
+  if (pn && PLANS[plan]) { pn.hidden = false; pn.textContent = `Seçilen paket: ${PLANS[plan]} · Önce 30 günlük ücretsiz deneme ile başlarsınız.`; }
+
+  const sicilT = document.getElementById('sicilT'), sicil = document.getElementById('sicil');
+  const SICIL = { avukat: ['Baro sicil numarası', ''], smmm: ['Oda sicil numarası', ''], bilirkisi: ['Bilirkişi sicil numarası', ''], kurum: ['Kurum / firma unvanı', ''] };
+  document.querySelectorAll('input[name="meslek"]').forEach(r => r.addEventListener('change', () => { if (r.checked && sicilT) sicilT.textContent = SICIL[r.value][0]; }));
+
+  document.querySelectorAll('[data-soon]').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault(); const m = a.closest('form').querySelector('.auth-msg');
+    m.hidden = false; m.className = 'auth-msg'; m.textContent = 'Şifre yenileme, hesap sistemi entegre edildiğinde bu sayfadan yapılabilecek.';
+  }));
+
+  document.querySelectorAll('form[data-auth]').forEach(f => f.addEventListener('submit', e => {
+    e.preventDefault();
+    const msg = f.querySelector('.auth-msg'); let bad = null;
+    f.querySelectorAll('input[required]').forEach(i => {
+      const ok = i.type === 'checkbox' ? i.checked : i.checkValidity() && i.value.trim() !== '';
+      i.setAttribute('aria-invalid', !ok); if (!ok && !bad) bad = i;
+    });
+    msg.hidden = false;
+    if (bad) {
+      msg.className = 'auth-msg err';
+      msg.textContent = bad.type === 'checkbox' ? 'Devam etmek için sözleşmeleri onaylamanız gerekir.'
+        : bad.type === 'email' ? 'Geçerli bir e-posta adresi girin.'
+        : bad.type === 'password' || bad.name === 'sifre' ? 'Şifre en az 8 karakter olmalıdır.'
+        : 'Lütfen zorunlu alanları doldurun.';
+      bad.focus(); return;
+    }
+    msg.className = 'auth-msg';
+    msg.textContent = 'Bu sayfa tasarım önizlemesidir; bilgileriniz hiçbir yere gönderilmedi. Giriş ve hesap oluşturma, uygulamayla entegre edildiğinde buradan çalışacak.';
+  }));
+  document.querySelectorAll('form[data-auth] input').forEach(i => i.addEventListener('input', () => i.removeAttribute('aria-invalid')));
 })();

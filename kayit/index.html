@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hesap Oluştur — Lexonomi</title>
+<meta name="description" content="Kredi kartı gerekmeden 30 gün ücretsiz Lexonomi hesabı oluşturun.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/favicon.ico" sizes="any"><link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Inter:wght@600&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css?v=7">
+</head>
+<body data-root="../" data-page="kayit">
+<div id="hdr"></div>
+<main class="auth">
+  <div class="wrap auth-grid">
+    <section class="auth-card">
+      <p class="crumb"><a href="../index.html">Ana Sayfa</a> / <span>Hesap Oluştur</span></p>
+      <h1 class="h-l">30 gün ücretsiz <span class="accent">başlayın.</span></h1>
+      <p class="auth-lead">Kredi kartı gerekmez. Deneme hesabı tüm modüllere erişimle açılır.</p>
+      <p class="auth-plan" id="planNote" hidden></p>
+      <form class="auth-form" data-auth novalidate>
+        <div class="auth-2">
+          <label>Ad<input name="ad" autocomplete="given-name" required></label>
+          <label>Soyad<input name="soyad" autocomplete="family-name" required></label>
+        </div>
+        <label>E-posta<input type="email" name="email" autocomplete="email" placeholder="ornek@hukukburosu.com" required></label>
+        <label>Telefon<input type="tel" name="tel" autocomplete="tel" placeholder="05xx xxx xx xx" required></label>
+        <fieldset class="seg">
+          <legend>Mesleğiniz</legend>
+          <label><input type="radio" name="meslek" value="avukat" checked><span>Avukat</span></label>
+          <label><input type="radio" name="meslek" value="smmm"><span>Mali Müşavir</span></label>
+          <label><input type="radio" name="meslek" value="bilirkisi"><span>Bilirkişi</span></label>
+          <label><input type="radio" name="meslek" value="kurum"><span>Kurum</span></label>
+        </fieldset>
+        <label id="sicilLbl"><span id="sicilT">Baro sicil numarası</span><input name="sicil" id="sicil" required></label>
+        <label>Şifre
+          <span class="pw"><input type="password" name="sifre" autocomplete="new-password" placeholder="En az 8 karakter" required minlength="8"><button type="button" class="pw-btn" aria-label="Şifreyi göster">Göster</button></span>
+        </label>
+        <label class="check"><input type="checkbox" name="onay" required> <span><a class="link" href="../sozlesmeler/kullanici-sozlesmesi.html" target="_blank">Kullanıcı Sözleşmesi</a> ve <a class="link" href="../sozlesmeler/deneme-surumu-kullanim-sozlesmesi.html" target="_blank">Deneme Sürümü Kullanım Sözleşmesi</a>'ni okudum, kabul ediyorum. <a class="link" href="../sozlesmeler/aydinlatma-metni.html" target="_blank">Aydınlatma Metni</a>'ni okudum.</span></label>
+        <label class="check"><input type="checkbox" name="ileti"> <span><a class="link" href="../sozlesmeler/ticari-elektronik-ileti-onay-metni.html" target="_blank">Ticari elektronik ileti</a> almayı kabul ediyorum. (İsteğe bağlı)</span></label>
+        <button class="btn btn-primary auth-submit" type="submit">Hesap Oluştur</button>
+        <p class="auth-msg" role="status" hidden></p>
+      </form>
+      <p class="auth-alt">Zaten hesabınız var mı? <a class="link" href="../giris/index.html">Giriş yapın</a></p>
+    </section>
+
+    <aside class="auth-side" aria-hidden="true">
+      <i class="hc-blob b1"></i><i class="hc-blob b2"></i><i class="hc-blob b3"></i>
+      <div class="auth-side-in">
+        <p class="kick">30 günlük deneme</p>
+        <div class="trial">
+          <div><b>100</b><span>arama<br>(kaynak ve künye)</span></div>
+          <div><b>20</b><span>hukuki<br>araştırma</span></div>
+          <div><b>10</b><span>belge<br>geliştirme</span></div>
+        </div>
+        <ul class="checks">
+          <li>Kredi kartı gerekmez</li>
+          <li>Tüm modüllere ve hesap araçlarına erişim</li>
+          <li>Deneme bitince dilediğiniz paketle devam edin</li>
+        </ul>
+        <p class="auth-small">Deneme hakkı hesap başına bir kez tanımlanır ve yenilenmez.</p>
+      </div>
+    </aside>
+  </div>
+</main>
+<div id="ftr"></div>
+<script src="../js/site.js?v=7"></script>
+</body>
+</html>
