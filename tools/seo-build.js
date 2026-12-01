@@ -92,8 +92,8 @@ const orgLd = () => ({
 const appLd = () => ({
   '@type': 'SoftwareApplication', '@id': BASE + '#uygulama', name: 'Lexonomi', applicationCategory: 'BusinessApplication', applicationSubCategory: 'Hukuki araştırma',
   operatingSystem: 'Web', inLanguage: 'tr', url: BASE, publisher: { '@id': BASE + '#kurum' },
-  description: 'Künye Arama, Kaynak Arama, Hukuki Araştırma ve Belge Geliştirme modüllerini tek çalışma masasında birleştiren hukuk kaynakları analitiği platformu. 11 milyonu aşkın karar, 36 hukuk kaynağı.',
-  featureList: ['Künye Arama', 'Kaynak Arama', 'Hukuki Araştırma', 'Belge Geliştirme', 'AAÜT, faiz, harç ve adli süre hesaplayıcıları'],
+  description: 'Künye Arama, Kaynak Arama, Hukuki Araştırma ve Belge Düzenle hizmetlerini tek platformda birleştiren hukuk kaynakları analitiği platformu. 39 hukuk kaynağı; TBB Yapay Zeka Kullanımı Etik İlkeleri referans alınarak tasarlanmıştır.',
+  featureList: ['Künye Arama', 'Kaynak Arama', 'Hukuki Araştırma', 'Belge Düzenle', 'AAÜT, faiz, harç ve adli süre hesaplayıcıları'],
   offers: [['Temel', 1500], ['Uzman', 3500], ['Profesyonel', 5000]].map(([n, p]) => ({ '@type': 'Offer', name: n + ' paket (aylık)', price: p, priceCurrency: 'TRY', url: BASE + 'paketler/' }))
 });
 const crumbLd = (rel, title) => {
@@ -224,21 +224,21 @@ Sitemap: ${BASE}sitemap.xml
 const L = p => BASE + p;
 fs.writeFileSync(path.join(SITE, 'llms.txt'), `# Lexonomi
 
-> Lexonomi, İnter Mundos Yazılım ve Teknoloji A.Ş. (Pamukkale Teknokent, Denizli) tarafından geliştirilen Türkçe hukuk kaynakları analitiği platformudur. Künye Arama, Kaynak Arama, Hukuki Araştırma ve Belge Geliştirme modüllerini tek çalışma masasında birleştirir. Avukatlar, mali müşavirler (SMMM), bilirkişiler ve kurumlar için tasarlanmıştır.
+> Lexonomi, İnter Mundos Yazılım ve Teknoloji A.Ş. (Pamukkale Teknokent, Denizli) tarafından geliştirilen Türkçe hukuk kaynakları analitiği platformudur. Künye Arama, Kaynak Arama, Hukuki Araştırma ve Belge Düzenle hizmetlerini tek platformda birleştirir. Akademisyenler, avukatlar, bilirkişiler, kamu kurumları, müşavirler ve regülasyon uzmanları için tasarlanmıştır; TBB Yapay Zeka Kullanımı Etik İlkeleri referans alınarak tasarlanmıştır.
 
 ## Temel bilgiler
-- Kapsam: 11 milyonu aşkın karar, 36 hukuk kaynağı — 8 yargı kaynağı (Yargıtay, Danıştay, Anayasa Mahkemesi, Uyuşmazlık Mahkemesi, BAM, BİM, ilk derece mahkemeleri, Sayıştay), 14 idari kaynak (ör. Kamu İhale Kurulu, Rekabet Kurumu, KVKK, RTÜK), 9 mevzuat türü ve 5 uluslararası kaynak (AİHM; Almanya, Fransa, İsviçre yüksek mahkemeleri).
-- Her sonuç veri tabanındaki gerçek bir karardır; künyesiyle listelenir ve tam metniyle açılır. Karar künyelerinde sıfır halüsinasyon.
-- Belgeler ve kişisel veriler yalnızca şirket sunucularında işlenir; yerel sunucularda çalışan yerel yapay zekâ kullanılır.
-- Baro'nun yapay zekâ kullanım ilkelerine uygun; TÜBİTAK projesi olarak geliştirildi.
-- Deneme: kredi kartı gerekmeden 30 gün ücretsiz — 100 arama, 20 hukuki araştırma, 10 belge geliştirme.
+- Kapsam: 39 hukuk kaynağından oluşan güncel veritabanı — 8 yargı kaynağı (Yargıtay, Danıştay, Anayasa Mahkemesi, Uyuşmazlık Mahkemesi, BAM, BİM, ilk derece mahkemeleri, Sayıştay), 14 idari kaynak (ör. Kamu İhale Kurulu, Rekabet Kurumu, KVKK, RTÜK), 9 mevzuat türü ve 8 uluslararası kaynak (AİHM, ABAD; Almanya, Fransa, İsviçre yüksek mahkemeleri).
+- Her sonuç veri tabanındaki gerçek bir karardır; künyesiyle listelenir ve tam metniyle açılır. Halüsinasyonu engellemek için 3 farklı güvenlik katmanı bulunur.
+- Kişisel veriler yalnızca yerel sunucularda işlenir; verileriniz yurtdışına çıkmaz. Yerel sunucularda çalışan yerel yapay zekâ kullanılır.
+- TBB'nin yapay zekâ kullanım ilkelerine uygun mimari; bir TÜBİTAK projesi olarak geliştirildi.
+- Deneme: kredi kartı gerekmeden 30 gün ücretsiz — 100 arama, 20 hukuki araştırma, 10 belge düzenleme.
 - Paketler (aylık): Temel 1.500 ₺, Uzman 3.500 ₺, Profesyonel 5.000 ₺. Yıllık ödeme 10 ay fiyatına 365 gün.
 - Çıktı biçimleri: Word (DOCX), PDF ve UYAP (UDF).
 - İletişim: ${ORG.phoneTxt} · ${ORG.email} · KEP ${ORG.kep}
 
 ## Ürün
-- [Modüller](${L('moduller/')}): Künye Arama, Kaynak Arama, Hukuki Araştırma, Belge Geliştirme
-- [Neden Lexonomi](${L('neden/')}): şirket sunucusu, yerel yapay zekâ, sıfır halüsinasyon, mesleki uyum
+- [Modüller](${L('moduller/')}): Künye Arama, Kaynak Arama, Hukuki Araştırma, Belge Düzenle
+- [Neden Lexonomi](${L('neden/')}): yerel sunucu, yerel yapay zekâ, minimum halüsinasyon, TBB ilkelerine uyum
 - [Hesap Paneli](${L('panel/')}): AAÜT vekâlet ücreti, kanuni faiz, harç ve adli süre hesaplayıcıları
 - [Paketler](${L('paketler/')}): fiyatlar ve kota karşılaştırması
 - [Sık sorulan sorular](${L('sss/')})

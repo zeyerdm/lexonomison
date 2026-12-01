@@ -545,3 +545,5 @@ a.post:hover .post-cover img { transform: scale(1.04); }
 .author-mono { flex: none; width: clamp(84px, 10vw, 120px); aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, var(--teal), var(--navy)); color: #F7F6F2; font-family: "Playfair Display", Georgia, serif; font-size: clamp(1.6rem, 3vw, 2.3rem); letter-spacing: .04em; }
 .doc-meta a:hover b { color: var(--teal); }
 @media (max-width: 600px) { .author-hero { flex-direction: column; align-items: flex-start; } }
+.hc-second.long { max-width: 980px; margin-inline: auto; left: 0; right: 0; font-size: clamp(1.25rem, 2.5vw, 2.05rem); line-height: 1.32; }
+@media (max-width: 760px) { .hc-second.long { font-size: 1.12rem; } }
