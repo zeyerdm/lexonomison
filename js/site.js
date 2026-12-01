@@ -71,10 +71,10 @@
         <div><h4>Kaynaklar</h4><ul>
           <li><a href="${root}blog/index.html">Blog</a></li><li><a href="${root}sss/index.html">Sık sorulan sorular</a></li><li><a href="${root}iletisim/index.html">İletişim</a></li></ul></div>
         <div><h4>Yasal</h4><ul>
-          <li><a href="https://lexonomi.com/sozlesmeler/kullanici-sozlesmesi" target="_blank" rel="noopener">Kullanıcı Sözleşmesi</a></li>
-          <li><a href="https://lexonomi.com/sozlesmeler/aydinlatma-metni" target="_blank" rel="noopener">Aydınlatma Metni</a></li>
-          <li><a href="https://lexonomi.com/sozlesmeler/veri-isleme-protokolu" target="_blank" rel="noopener">Veri İşleme Protokolü</a></li>
-          <li><a href="https://lexonomi.com/cerez-politikasi" target="_blank" rel="noopener">Çerez Politikası</a></li></ul></div>
+          <li><a href="${root}sozlesmeler/kullanici-sozlesmesi.html">Kullanıcı Sözleşmesi</a></li>
+          <li><a href="${root}sozlesmeler/aydinlatma-metni.html">Aydınlatma Metni</a></li>
+          <li><a href="${root}sozlesmeler/veri-isleme-protokolu.html">Veri İşleme Protokolü</a></li>
+          <li><a href="${root}sozlesmeler/cerez-politikasi.html">Çerez Politikası</a></li><li><a href="${root}sozlesmeler/index.html">Tüm sözleşmeler</a></li></ul></div>
       </div>
       <div class="foot-bottom"><span>© <span id="yr">2026</span> İnter Mundos Yazılım ve Teknoloji Anonim Şirketi</span><span>Lexonomi yalnızca zorunlu çerezler kullanır.</span></div>
     </div>
@@ -185,4 +185,11 @@
   addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(run); } }, { passive: true });
   addEventListener('resize', run);
   run();
+})();
+
+/* İçindekiler: okunan başlığı işaretle */
+(() => {
+  const links = [...document.querySelectorAll('.doc-toc nav a')]; if (!links.length || !('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id)); }), { rootMargin: '-20% 0px -70% 0px' });
+  links.forEach(a => { const t = document.getElementById(a.getAttribute('href').slice(1)); if (t) io.observe(t); });
 })();

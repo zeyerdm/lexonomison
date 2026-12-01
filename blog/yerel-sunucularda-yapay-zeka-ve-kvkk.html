@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yerel Sunucularda Yapay Zekâ ve Veri İşleme — Lexonomi</title>
+<meta name="description" content="Bulut tabanlı hizmetler ile yerel sunucularda çalışan açık kaynak büyük dil modellerinin KVKK m.9 ve Avukatlık Kanunu m.36 bakımından değerlendirilmesi.">
+<link rel="icon" href="../assets/favicon.ico" sizes="any"><link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Inter:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css?v=6">
+</head>
+<body data-root="../" data-page="blog">
+<div id="hdr"></div>
+<main>
+  <section class="page-hero doc-hero">
+    <div class="wrap">
+      <p class="crumb"><a href="../index.html">Ana Sayfa</a> / <a href="index.html">Blog</a> / <span>Veri Güvenliği &amp; KVKK</span></p>
+      <p class="eyebrow"><i></i>Veri Güvenliği &amp; KVKK</p>
+      <h1 class="h-l" style="max-width:900px">Yerel Sunucularda Yapay Zekâ ve Veri İşleme: KVKK ve Sır Saklama Yükümlülüğü</h1>
+      <p class="doc-meta"><b>Dr. Ömer Faruk BAYRAKCI</b> · <time datetime="2026-11-27">27 Kasım 2026</time></p>
+      <div class="doc-cover"><img src="../assets/blog-kvkk-cover.jpg" alt="" width="1600" height="900"></div>
+    </div>
+  </section>
+  <section class="sec" style="padding-top:1rem">
+    <div class="wrap doc-layout">
+      <article class="prose">
+          <h2 id="giris">1. Giriş</h2>
+          <p>Yapay zekâ uygulamaları, son yıllarda hukuk bürolarından sağlık kuruluşlarına, muhasebe ve insan kaynakları birimlerine kadar geniş bir kurumsal yelpazede kullanılmaya başlanmıştır. Sözleşme incelemesi, dilekçe taslağı hazırlanması ve hacimli dosyaların özetlenmesi gibi zaman alan işlemler, büyük dil modelleri (Large Language Models, LLM) aracılığıyla kısa sürede tamamlanabilir hâle gelmiştir. Ne var ki bu verimlilik artışı, uygulamada çoğu zaman göz ardı edilen temel bir soruyu gündeme getirmektedir: Yapay zekâ sistemlerine aktarılan belgeler ve bu belgelerde yer alan kişisel veriler nerede ve kim tarafından işlenmektedir?</p>
+
+          <h2 id="kavramsal-cerceve">2. Kavramsal Çerçeve: Yerel Sunucularda Veri İşleme</h2>
+          <p>Yerel sunucularda veri işleme, açık kaynak bir büyük dil modelinin kurumun doğrudan denetimi altındaki sunuculara kurulması ve veri işleme ile çıkarım (inference) faaliyetlerinin tamamının bu sunucular üzerinde gerçekleştirilmesi olarak tanımlanabilir. Söz konusu sunucular, kurumun kendi tesislerinde veya yurt içindeki özel bir veri merkezinde konumlanabilir.</p>
+          <p>Bu modelin belirleyici özelliği, işleme konu verinin kurumun bilgi işlem altyapısı dışına çıkmamasıdır. Kullanıcı tarafından iletilen sorgu, analiz edilen belge ve modelin ürettiği çıktı, sürecin her aşamasında kurumun kontrolündeki ortamda kalır.</p>
+          <p>Yaklaşımın teknik yapısı üç temel bileşenden oluşmaktadır:</p>
+          <ul>
+            <li><strong>Açık kaynak model:</strong> Model ağırlıkları kamuya açık olan ve kurumun kendi donanımı üzerinde çalıştırılabilen modellerdir (örneğin Llama, Mistral, Qwen veya Gemma model aileleri).</li>
+            <li><strong>Yerel donanım:</strong> Modelin çalıştırılması için gerekli işlem gücünü sağlayan, çoğunlukla grafik işlem birimi (GPU) ile donatılmış sunuculardır.</li>
+            <li><strong>Çıkarım yazılımı ve uygulama katmanı:</strong> Modeli kullanıma sunan servis yazılımı ile kullanıcıların belge yükleyerek sorgu yönelttikleri arayüzden ibarettir.</li>
+          </ul>
+          <p>Çıkarım kavramı, eğitimi tamamlanmış bir modelin kendisine sunulan yeni bir girdiye (örneğin bir sözleşme metnine) karşılık çıktı üretmesi sürecini ifade eder. Yapay zekâ sistemleriyle gerçekleştirilen günlük işlemlerin büyük çoğunluğu esasen birer çıkarım işlemidir. Bu işlem, bulut tabanlı hizmetlerde sağlayıcının sunucularında, yerel kurulumlarda ise kurumun kendi sunucularında gerçekleşir.</p>
+
+          <h2 id="bulut-hizmetleri">3. Bulut Tabanlı Yapay Zekâ Hizmetlerinde Verinin İşlenmesi</h2>
+          <p>Google (Gemini), AWS (Bedrock), OpenAI (ChatGPT) ve Anthropic (Claude) gibi sağlayıcıların sunduğu yapay zekâ hizmetlerinde model, kullanıcının cihazında değil, sağlayıcının sunucularında çalışmaktadır. Bu mimari, modelin bir belgeyi işleyebilmesi için belge içeriğinin, içerdiği kişisel verilerle birlikte sağlayıcının sunucularına iletilmesini zorunlu kılmaktadır. Söz konusu zorunluluk, tercihe bağlı bir uygulamadan değil, teknolojinin işleyiş biçiminden kaynaklanmaktadır.</p>
+          <p>Büyük ölçekli sağlayıcıların önemli bir kısmı, kurumsal ve API müşterilerine; verilerin model eğitiminde kullanılmaması, saklama sürelerinin sınırlandırılması, şifreleme ve veri işleme sözleşmeleri gibi çeşitli güvenceler sunmaktadır. Bu güvencelerin önemi yadsınamaz. Bununla birlikte, söz konusu güvencelerin tamamı sözleşmesel ve teknik taahhüt niteliğindedir ve aşağıdaki olguları ortadan kaldırmamaktadır:</p>
+          <ul>
+            <li>Veri, işlendiği andan itibaren üçüncü bir kuruluşun altyapısında bulunmakta ve bu kuruluş hukuken veri işleyen sıfatını taşımaktadır.</li>
+            <li>Sunucuların önemli bir kısmı yurt dışında bulunduğundan, işlem KVKK kapsamında yurt dışına veri aktarımı niteliği kazanmaktadır.</li>
+            <li>Verinin hangi ülkede ve ne kadar süreyle muhafaza edildiği ile hangi yabancı mevzuatın (örneğin kamu makamlarının veri taleplerine ilişkin düzenlemelerin) kapsamına girdiği, veri sorumlusunun değil sağlayıcının politikalarına bağlıdır ve bu politikalar zaman içinde değişime uğrayabilir.</li>
+          </ul>
+          <p>Yerel kurulum modelinde ise yukarıda sayılan aktarım zinciri bütünüyle ortadan kalkmaktadır; zira veri, modele ulaşmak için kurumun ağını terk etmemektedir.</p>
+
+          <h2 id="kvkk-degerlendirme">4. Kişisel Verilerin Korunması Hukuku Bakımından Değerlendirme</h2>
+          <p>Yurt dışında konumlanan bir sunucu üzerinde çalışan yapay zekâ hizmetine kişisel veri içeren bir belgenin iletilmesi, KVKK'nın 9. maddesi anlamında bir yurt dışına aktarım teşkil etmektedir.</p>
+          <p>Bu alanda 2024 yılında kapsamlı değişiklikler gerçekleştirilmiştir:</p>
+          <ul>
+            <li>7499 sayılı Kanun ile KVKK'nın 9. maddesi yeniden düzenlenmiş; uygulamaya ilişkin usul ve esaslar, 10.07.2024 tarihli ve 32598 sayılı Resmî Gazete'de yayımlanan Kişisel Verilerin Yurt Dışına Aktarılmasına İlişkin Usul ve Esaslar Hakkında Yönetmelik ile belirlenmiştir.</li>
+            <li>Önceki düzenleme uyarınca açık rızaya dayalı olarak gerçekleştirilen aktarımlar 1 Eylül 2024 tarihine kadar geçerli kabul edilmiştir. Bu tarihten itibaren aktarımların yeterlilik kararı, uygun güvenceler (başta standart sözleşmeler olmak üzere) veya arızi haller gibi kanunda öngörülen mekanizmalardan birine dayandırılması gerekmektedir.</li>
+            <li>Kişisel Verileri Koruma Kurulu'nun 04.06.2024 tarihli ve 2024/959 sayılı kararıyla dört tip standart sözleşme metni yayımlanmıştır. Bu metinler üzerinde değişiklik yapılması mümkün olmayıp imzalanmalarının ardından Kurum'a bildirilmeleri zorunludur.</li>
+          </ul>
+          <p>Bu çerçevede, bulut tabanlı bir yapay zekâ hizmetini kişisel verilerle kullanan veri sorumlusu; sağlayıcı ile standart sözleşme akdetmek, sözleşmeyi süresi içinde Kurum'a bildirmek, aydınlatma metinlerini güncellemek ve aktarımın hukuki dayanağını belgelemek gibi bir dizi yükümlülükle karşı karşıya kalmaktadır. Verinin yurt dışına hiç aktarılmadığı durumlarda ise bu yükümlülüklerin önemli bir kısmı baştan doğmamaktadır.</p>
+
+          <h3 id="sir-saklama">4.1. Hukuk Mesleği Bakımından Sır Saklama Yükümlülüğü</h3>
+          <p>Avukatlık mesleği bakımından mesele yalnızca kişisel verilerin korunması hukukuyla sınırlı değildir. 1136 sayılı Avukatlık Kanunu'nun 36. maddesinde düzenlenen sır saklama yükümlülüğü, müvekkillere ait bilgilerin üçüncü kişilere ait altyapılara iletilmesi hususunda ayrıca özen gösterilmesini gerektirmektedir. Dava dosyaları, özel nitelikli kişisel veriler ve ticari sır niteliği taşıyan sözleşmeler, yerel veri işlemenin en belirgin fayda sağladığı belge türleri arasında yer almaktadır.</p>
+
+          <h2 id="avantajlar">5. Yerel Veri İşlemenin Sağladığı Avantajlar</h2>
+          <p>Yerel sunucularda veri işleme yaklaşımının başlıca avantajları aşağıdaki şekilde sıralanabilir:</p>
+          <ul>
+            <li><strong>Veri güvenliği:</strong> Verinin hangi ortamda muhafaza edileceği, kimlerin erişim yetkisine sahip olacağı ve ne zaman imha edileceği hususları münhasıran şirketin takdirindedir.</li>
+            <li><strong>KVKK'ya uyumun kolaylaşması:</strong> Yurt dışına aktarım ve üçüncü taraf veri işleyen ilişkisinden kaynaklanan yükümlülükler büyük ölçüde ortadan kalkmaktadır.</li>
+            <li><strong>Gizlilik ve sır saklama:</strong> Müvekkil veya müşteri bilgileri yurtdışına çıkmamakta; bu sayede meslek sırrına ilişkin riskler azalmaktadır.</li>
+            <li><strong>İnternet bağlantısından bağımsızlık:</strong> Sistem, dış ağlara kapalı ortamlarda dahi işlevini sürdürebilmektedir.</li>
+          </ul>
+
+          <h2 id="sonuc">6. Sonuç</h2>
+          <p>Yapay zekâ teknolojilerinden yararlanma ile verinin denetimini muhafaza etme, birbirini dışlayan tercihler olarak değerlendirilmemelidir. Bulut tabanlı hizmetler hızlı kurulum ve yüksek performanslı modellere erişim imkânı sunmakla birlikte, verinin yurt dışıyla paylaşılmasını zorunlu kılmaktadır. Yerel sunucularda çalışan açık kaynak modeller ise veriyi kurumun sınırları içinde tutarak yapay zekânın sağladığı verimliliği gizlilikten taviz verilmeksizin elde etmeyi mümkün kılmaktadır.</p>
+          <p>Uygun modelin belirlenmesi; işlenen verinin hassasiyet derecesine, işlem hacmine ve kurumun teknik kapasitesine bağlıdır. Bununla birlikte, özel nitelikli kişisel veri ve meslek sırrı kapsamında bilgi işleyen kurumlar bakımından yerel veri işlemenin bir tercih olmaktan çıkarak giderek bir gereklilik hâline geldiği ileri sürülebilir.</p>
+
+          <h2 id="kaynaklar">Kaynaklar</h2>
+          <ul>
+            <li><a href="https://www.kvkk.gov.tr/Icerik/2053/Yurtdisina-Aktarim" target="_blank" rel="noopener">KVKK – Yurt Dışına Aktarım</a></li>
+            <li><a href="https://www.kvkk.gov.tr/Icerik/7938/Standart-Sozlesmeler-ve-Baglayici-Sirket-Kurallarina-Iliskin-Dokumanlar-Hakkinda-Kamuoyu-Duyurusu" target="_blank" rel="noopener">KVKK – Standart Sözleşmeler ve Bağlayıcı Şirket Kurallarına İlişkin Dokümanlar Hakkında Kamuoyu Duyurusu</a></li>
+            <li><a href="https://www.kvkk.gov.tr/Icerik/8170/Yurt-Disina-Kisisel-Veri-Aktariminda-Kullanilacak-Standart-Sozlesmelerde-Dikkat-Edilmesi-Gereken-Hususlara-Iliskin-Kamuoyu-Duyurusu" target="_blank" rel="noopener">KVKK – Standart Sözleşmelerde Dikkat Edilmesi Gereken Hususlar (5 Şubat 2025)</a></li>
+          </ul>
+        </article>
+      <aside class="doc-toc"><b>İçindekiler</b><nav><a href="#giris">1. Giriş</a><a href="#kavramsal-cerceve">2. Kavramsal Çerçeve: Yerel Sunucularda Veri İşleme</a><a href="#bulut-hizmetleri">3. Bulut Tabanlı Yapay Zekâ Hizmetlerinde Verinin İşlenmesi</a><a href="#kvkk-degerlendirme">4. Kişisel Verilerin Korunması Hukuku Bakımından Değerlendirme</a><a href="#avantajlar">5. Yerel Veri İşlemenin Sağladığı Avantajlar</a><a href="#sonuc">6. Sonuç</a><a href="#kaynaklar">Kaynaklar</a></nav><div class="doc-cta"><p>Verileriniz yalnızca şirket sunucularında işlenir.</p><a class="btn btn-primary btn-sm" href="../neden/index.html">Temel ilkelerimiz</a></div></aside>
+    </div>
+  </section>
+</main>
+<div id="ftr"></div>
+<script src="../js/site.js?v=6"></script>
+</body>
+</html>
