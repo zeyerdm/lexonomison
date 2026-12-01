@@ -30,7 +30,8 @@
   <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
 </svg>`;
-  document.body.insertAdjacentHTML('afterbegin', ICONS);
+  /* Menü, altbilgi ve ikonlar tools/seo-build.js ile HTML'e sabit yazılır; yalnızca eksikse burada eklenir */
+  if (!document.getElementById('lx')) document.body.insertAdjacentHTML('afterbegin', ICONS);
 
   /* Üst bar: ana sitedeki menüyle birebir aynı */
   const NAV = [

@@ -1,0 +1,23 @@
+# Lexonomi — arama motorları ve yapay zekâ asistanları sitenin tamamını okuyabilir
+User-agent: *
+Allow: /
+Disallow: /giris/
+Disallow: /kayit/
+Disallow: /tools/
+
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://zeyerdm.github.io/lexonomison/sitemap.xml
