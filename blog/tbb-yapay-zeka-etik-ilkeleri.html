@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hukuk Alanında Yapay Zekânın Kullanımında TBB'nin Belirlediği Etik İlkeler — Lexonomi</title>
+<meta name="description" content="TBB'nin &quot;Avukatlar İçin Yapay Zekâ Kullanımı Tavsiye Rehberi&quot;nde belirlenen etik ilkeler, uygulamaya yansımaları ve veri işleme mimarisiyle ilişkisi.">
+<link rel="icon" href="../assets/favicon.ico" sizes="any"><link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Inter:wght@600&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css?v=8">
+</head>
+<body data-root="../" data-page="blog">
+<div id="hdr"></div>
+<main>
+  <section class="page-hero doc-hero">
+    <div class="wrap">
+      <p class="crumb"><a href="../index.html">Ana Sayfa</a> / <a href="index.html">Blog</a> / <span>Meslek Etiği</span></p>
+      <p class="eyebrow"><i></i>Meslek Etiği</p>
+      <h1 class="h-l" style="max-width:900px">Hukuk Alanında Yapay Zekânın Kullanımında TBB'nin Belirlediği Etik İlkeler</h1>
+      <p class="doc-meta"><b>Dr. Ömer Faruk BAYRAKCI</b> · <time datetime="2026-11-27">27 Kasım 2026</time></p>
+      <div class="doc-cover gen" aria-hidden="true"><i class="hc-blob b1"></i><i class="hc-blob b2"></i><i class="hc-blob b3"></i><span>Hukuk Alanında Yapay Zekânın Kullanımında TBB'nin Belirlediği Etik İlkeler</span><svg viewBox="218 122 200 166" fill="none"><circle cx="238" cy="249" r="13" fill="currentColor"/><circle cx="398" cy="250" r="13" fill="currentColor"/><path d="M262 245 C 270 241, 278 236, 285 233 C 320 216, 346 192, 353 162 C 357 143, 349 130, 338 137 C 322 148, 300 192, 293 226 C 288 252, 299 271, 323 275 C 342 279, 362 270, 378 257" stroke="currentColor" stroke-width="13" stroke-linecap="round"/></svg></div>
+    </div>
+  </section>
+  <section class="sec" style="padding-top:1rem">
+    <div class="wrap doc-layout">
+      <article class="prose">
+<h2 id="1-giris">1. Giriş</h2>
+<p>Yapay zekâ araçlarının avukatlık faaliyetlerinde yaygınlaşmasıyla birlikte, tartışmanın odağı bu araçların kullanılıp kullanılmayacağı sorusundan, hangi sınırlar içinde kullanılacağı sorusuna kaymıştır. Mevzuat araştırması, belge özetleme ve dilekçe taslağı hazırlama gibi işlemlerde sağlanan verimlilik; mesleki sır, kişisel verilerin korunması, hukuki doğruluk ve mesleki sorumluluk gibi avukatlık mesleğinin temel değerleriyle birlikte değerlendirilmek durumundadır.</p>
+<p>Bu ihtiyaca karşılık olarak Türkiye Barolar Birliği, 28 Ağustos 2026 tarihinde “Avukatlar İçin Yapay Zekâ Kullanımı Tavsiye Rehberi”ni yayımlamıştır. Bu yazıda, Rehber çerçevesinde TBB tarafından belirlenen etik ilkeler incelenmekte; ilkelerin uygulamaya yansımaları ve veri işleme mimarisi tercihleriyle ilişkisi değerlendirilmektedir.</p>
+<h2 id="2-tbb-duzenlemesinin-arka-plani-ve-niteligi">2. TBB Düzenlemesinin Arka Planı ve Niteliği</h2>
+<p>Rehber, TBB Bilişim ve Teknoloji Hukuku Komisyonu tarafından hazırlanmış olup 14-15 Şubat 2026 tarihlerinde Ankara'da gerçekleştirilen “Yapay Zekâ ve Avukatlık Çalıştayı”nda ortaya çıkan birikime dayanmaktadır. Rehber, yapay zekâyı avukatın yerine geçen bir özne olarak değil, mesleki faaliyeti destekleyen bir araç olarak konumlandırmaktadır.</p>
+<p>Çalıştayın sonuç panelinde katılımcılar, altı “vazgeçilmez ilke” üzerinde görüş birliğine varmıştır:</p>
+<ul><li>İnsan denetiminin her aşamada korunması,</li><li>Nihai mesleki sorumluluğun avukata ait olması,</li><li>Yapay zekâ çıktılarının eleştirel doğrulamaya tabi tutulması,</li><li>Müvekkil gizliliğinin ve sır saklama yükümlülüğünün korunması,</li><li>Kişisel verilerin güvenliğinin sağlanması,</li><li>Şeffaflık, hesap verebilirlik ve etik kullanım standartlarının geliştirilmesi.</li></ul>
+<p>Rehberin hukuki niteliği bakımından belirtilmesi gereken husus, metnin kendisini “tavsiye” niteliğinde tanımlamasıdır. Bu nedenle Rehber, kendi başına yeni bir yaptırım kaynağı oluşturmamakta; Avukatlık Kanunu, TBB Meslek Kuralları ve KVKK'dan doğan mevcut yükümlülüklerin yapay zekâ kullanımına nasıl uygulanacağını somutlaştırmaktadır.</p>
+<h2 id="3-rehberde-belirlenen-etik-ilkeler">3. Rehberde Belirlenen Etik İlkeler</h2>
+<p>Rehberin çatı ilkesi şu şekilde ifade edilmiştir: Avukat yapay zekadan yararlanabilir; ancak mesleki sırrı, kişisel verileri, müvekkilin menfaatini, nihai hukuki muhakemeyi ve mesleki sorumluluğu hiçbir aşamada yapay zekâya veya üçüncü kişilere devredemez. Bu çatı ilke, aşağıdaki alt ilkelerle somutlaştırılmaktadır.</p>
+<h3 id="3-1-insan-denetimi-ve-nihai-sorumluluk">3.1. İnsan Denetimi ve Nihai Sorumluluk</h3>
+<p>Rehbere göre nihai sorumluluk avukattadır ve avukat, yapay zekâ çıktısını mesleki muhakemesinin yerine koyamaz. Yapay zekâ tarafından üretilen içerikler; hukuki doğruluk, güncel mevzuat ve içtihat, maddi vakıalar, delil durumu ve müvekkil menfaati bakımından avukat tarafından denetlenmeden müvekkile, mahkemeye, idareye veya üçüncü kişilere sunulmamalıdır.</p>
+<h3 id="3-2-dogrulama-yukumlulugu">3.2. Doğrulama Yükümlülüğü</h3>
+<p>Rehber, yapay zekâ sistemlerinin gerçekte bulunmayan içtihat, mevzuat, kaynak veya maddi vakıaları doğruymuş gibi üretebilmesi anlamına gelen “halüsinasyon” riskine dikkat çekmektedir. Uydurma içtihat, hatalı atıf ve onaylama yanlılığı gibi riskler nedeniyle hukuki çıktıların resmî ve güvenilir kaynaklardan doğrulanması gerekmektedir.</p>
+<h3 id="3-3-mesleki-sir-ve-muvekkil-gizliligi">3.3. Mesleki Sır ve Müvekkil Gizliliği</h3>
+<p>Avukatlık Kanunu'nun 36. maddesi ve TBB Meslek Kurallarından doğan sır saklama yükümlülüğü, yapay zekâ kullanımından bağımsız olarak mutlak biçimde korunur. Müvekkile ait bilgiler, gerekli teknik ve hukuki güvenceler sağlanmadan yapay zekâ araçlarına girilmemelidir.</p>
+<h3 id="3-4-kisisel-verilerin-korunmasi">3.4. Kişisel Verilerin Korunması</h3>
+<p>Rehber; veri minimizasyonu, aydınlatma, güvenlik tedbirleri ve yurt dışına aktarım gibi KVKK yükümlülüklerini yapay zekâ kullanımının ön koşulu olarak ele almaktadır. Kullanılacak sistem bakımından veri lokasyonu ve yurt dışına aktarım, alt veri işleyenler, verinin model eğitiminde yeniden kullanılıp kullanılmadığı, log kayıtları ve silme imkânı, çok faktörlü kimlik doğrulama, sızma testleri ve veri işleyen sözleşmeleri incelenmelidir. Hassas dosyalarda verinin doğrudan modele verilmesi yerine, büro denetimindeki bilgi deposundan veri çeken RAG benzeri veya kapalı sistemler tercih edilmelidir.</p>
+<h3 id="3-5-muvekkilin-bilgilendirilmesi-ve-seffaflik">3.5. Müvekkilin Bilgilendirilmesi ve Şeffaflık</h3>
+<p>Yapay zekâ kullanımının müvekkilin haklarını veya hukuki stratejisini etkileyebileceği durumlarda müvekkil açıkça ve kayıt altına alınabilir biçimde bilgilendirilmelidir. Rehber, gerekli hâllerde onam mekanizmasına da yer vermektedir.</p>
+<h3 id="3-6-esitlik-ve-ayrimcilik-yasagi">3.6. Eşitlik ve Ayrımcılık Yasağı</h3>
+<p>Yapay zekâ çıktılarındaki önyargı ve ayrımcı sonuç üretme riskine karşı avukatın dikkatli olması gerekmektedir.</p>
+<h3 id="3-7-akilci-ucretlendirme">3.7. Akılcı Ücretlendirme</h3>
+<p>Rehbere göre avukatlık hizmetinin değeri, kullanılan aracın hızına değil, avukatın muhakemesine ve özenine dayanır.</p>
+<h3 id="3-8-kurumsal-standartlar-ve-egitim">3.8. Kurumsal Standartlar ve Eğitim</h3>
+<p>TBB ve baroların belirli ürünlere onay vermek yerine güvenilirlik kriterleri ve eğitim standartları geliştirmesi öngörülmektedir. Staj ve meslek içi eğitimlere yapay zekâ okuryazarlığı, etik kullanım ve doğrulama becerilerinin dahil edilmesi önerilmektedir.</p>
+<h2 id="4-degerlendirme">4. Değerlendirme</h2>
+<h3 id="4-1-ilkelerin-uygulamaya-yansimasi">4.1. İlkelerin Uygulamaya Yansıması</h3>
+<p>Rehberde yer alan ilkelerin önemli bir kısmı yeni yükümlülükler ihdas etmekten çok, mevcut meslek hukuku ve kişisel verilerin korunması hukuku yükümlülüklerinin yapay zekâ bağlamında nasıl yorumlanacağını göstermektedir. Sır saklama yükümlülüğünün ihlali, Rehberden bağımsız olarak disiplin yaptırımı doğurabilir. Bu yönüyle Rehber, avukatın özen yükümlülüğünün içeriğini somutlaştıran bir yorum aracı işlevi görmektedir.</p>
+<p>Doktrinde Rehbere yöneltilen başlıca eleştiriler iki noktada toplanmaktadır. İlki, her ilkenin dayanağının (kanun, Meslek Kuralı, KVKK, usul kuralı veya iyi uygulama tavsiyesi) açıkça etiketlenmemesidir. İkincisi ise ajan sistemleri, istem enjeksiyonu (prompt injection), RAG veri depolarının zehirlenmesi ve deepfake delil gibi güncel teknolojik risklerin yeterince ele alınmamasıdır. Bu nedenle Rehberin düzenli olarak güncellenen yaşayan bir belge olarak ele alınması önerilmektedir.</p>
+<h3 id="4-2-veri-isleme-mimarisi-ile-iliskisi">4.2. Veri İşleme Mimarisi ile İlişkisi</h3>
+<p>Rehberin özellikle kişisel veriler ve mesleki sır başlıklarındaki ilkeleri, kullanılan yapay zekâ sisteminin teknik mimarisini doğrudan ilgilendirmektedir. Veri lokasyonu, yurt dışına aktarım, alt veri işleyenler ve verinin model eğitiminde yeniden kullanılması gibi incelenmesi gereken hususlar, büyük ölçüde bulut tabanlı hizmetlerin yapısından kaynaklanmaktadır.</p>
+<p>Bu çerçevede, açık kaynak büyük dil modellerinin yerel sunucularına kurularak çalıştırılması anlamına gelen yerel sunucularda veri işleme yaklaşımı, Rehberin özel güvence gerektiren üçüncü kategorisinde aradığı “kapalı sistem” ve “erişim sınırlaması” gerekliliklerini karşılamaya elverişli bir model olarak değerlendirilebilir. Rehberin hassas dosyalar için tercih edilmesini önerdiği, büro denetimindeki bilgi deposundan veri çeken RAG benzeri sistemler de yerel kurulumla birlikte uygulanabilmektedir. Bununla birlikte yerel kurulum, insan denetimi, doğrulama ve müvekkilin bilgilendirilmesi gibi diğer ilkeleri kendiliğinden karşılamaz; bu ilkeler sistem mimarisinden bağımsız olarak geçerliliğini korur.</p>
+<h2 id="5-sonuc">5. Sonuç</h2>
+<p>TBB tarafından yayımlanan “Avukatlar İçin Yapay Zekâ Kullanımı Tavsiye Rehberi”, Türkiye'de avukatlık mesleğinde yapay zekâ kullanımına ilişkin ilk kapsamlı meslek içi çerçeveyi oluşturmaktadır. Rehberin temel yaklaşımı, yapay zekâyı yasaklamak yerine; insan denetimi, doğrulama, mesleki sır, kişisel verilerin korunması, şeffaflık ve nihai sorumluluk ilkeleri ekseninde, risk düzeyine göre kademelendirilmiş bir kullanım rejimi öngörmektir.</p>
+<p>Rehber tavsiye niteliğinde olmakla birlikte, dayandığı yükümlülüklerin büyük kısmı Avukatlık Kanunu, TBB Meslek Kuralları ve KVKK'dan kaynaklanmaktadır. Bu nedenle avukatların ve hukuk teknolojisi geliştiricilerinin, kullanılan yapay zekâ sistemlerini Rehberde sayılan ilkeler ışığında değerlendirmesi; özellikle hassas veri içeren işlerde verinin kurum dışına çıkmadığı kapalı sistem mimarilerini tercih etmesi, mesleki sorumluluk riskini azaltmanın etkili yollarından biri olarak görülmektedir.</p>
+<h2 id="kaynaklar">Kaynaklar</h2>
+<ul><li><a href="https://www.barobirlik.org.tr/Haberler/tbb-avukatlikta-yapay-zeka-kullanimina-iliskin-tavsiye-rehberini-yayimladi-86648" target="_blank" rel="noopener">Türkiye Barolar Birliği – TBB, Avukatlıkta Yapay Zeka Kullanımına İlişkin Tavsiye Rehberini Yayımladı</a></li><li><a href="https://d.barobirlik.org.tr/2026/yapayzekatavsiyerehberi.pdf" target="_blank" rel="noopener">Türkiye Barolar Birliği – Avukatlar İçin Yapay Zekâ Kullanımı Tavsiye Rehberi (PDF)</a></li><li><a href="https://www.barobirlik.org.tr/Haberler/turkiye-barolar-birligi-yapay-zeka-ve-avukatlik-calistayi-sonuc-paneli-gerceklestirildi-86541" target="_blank" rel="noopener">Türkiye Barolar Birliği – Yapay Zeka ve Avukatlık Çalıştayı Sonuç Paneli</a></li><li><a href="https://hukukansiklopedisi.com/avukatlar-icin-yapay-zeka-kullanimi-tavsiye-rehberi/" target="_blank" rel="noopener">Hukuk Ansiklopedisi – Avukatlar İçin Yapay Zekâ Kullanımı Tavsiye Rehberi</a></li></ul>
+      </article>
+      <aside class="doc-toc"><b>İçindekiler</b><nav><a href="#1-giris">1. Giriş</a><a href="#2-tbb-duzenlemesinin-arka-plani-ve-niteligi">2. TBB Düzenlemesinin Arka Planı ve Niteliği</a><a href="#3-rehberde-belirlenen-etik-ilkeler">3. Rehberde Belirlenen Etik İlkeler</a><a href="#4-degerlendirme">4. Değerlendirme</a><a href="#5-sonuc">5. Sonuç</a><a href="#kaynaklar">Kaynaklar</a></nav><div class="doc-cta"><p>Verileriniz yalnızca şirket sunucularında işlenir.</p><a class="btn btn-primary btn-sm" href="../neden/index.html">Temel ilkelerimiz</a></div></aside>
+    </div>
+  </section>
+</main>
+<div id="ftr"></div>
+<script src="../js/site.js?v=8"></script>
+</body>
+</html>

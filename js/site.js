@@ -237,3 +237,12 @@
   }));
   document.querySelectorAll('form[data-auth] input').forEach(i => i.addEventListener('input', () => i.removeAttribute('aria-invalid')));
 })();
+
+/* Blog kategori süzgeci */
+(() => {
+  const btns = [...document.querySelectorAll('.blog-filter button')]; if (!btns.length) return;
+  btns.forEach(b => b.addEventListener('click', () => {
+    btns.forEach(x => x.classList.toggle('on', x === b));
+    document.querySelectorAll('.blog-list .post').forEach(p => { p.hidden = !!b.dataset.cat && p.dataset.cat !== b.dataset.cat; });
+  }));
+})();

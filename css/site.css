@@ -492,3 +492,22 @@ a.card:hover { box-shadow: var(--shadow); transform: translateY(-3px); }
 .auth-grid { align-items: start; }
 .auth-side { position: sticky; top: 88px; height: calc(100vh - 110px); max-height: 760px; min-height: 520px; align-items: center; }
 @media (max-width: 900px) { .auth-side { position: relative; top: auto; height: auto; min-height: 0; max-height: none; } }
+
+/* ---- Blog listesi ve kodla çizilen kapaklar ---- */
+.blog-filter { display: flex; width: fit-content; margin: 0 auto 2.2rem; }
+.blog-list { align-items: stretch; }
+.post { padding: 0 0 1.6rem; overflow: hidden; }
+.post > :not(.post-cover) { margin-inline: 1.6rem; }
+.post-cover { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; background: linear-gradient(160deg, #FFFFFF, #F4F2EC); margin-bottom: .4rem; }
+.post-cover img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s var(--ease); }
+a.post:hover .post-cover img { transform: scale(1.04); }
+.gen .hc-blob { position: absolute; filter: blur(40px); opacity: .55; }
+.gen .hc-blob.b1 { width: 70%; height: 90%; left: -15%; top: -30%; }
+.gen .hc-blob.b2 { width: 60%; height: 80%; right: -15%; bottom: -30%; }
+.gen .hc-blob.b3 { width: 70%; height: 90%; right: -10%; bottom: -40%; }
+.post-cover.gen > span { position: absolute; left: 1.4rem; bottom: 1.2rem; right: 1.4rem; font-family: "Playfair Display", Georgia, serif; font-size: 1.5rem; line-height: 1.15; color: var(--navy); }
+.post-cover.gold { background: linear-gradient(160deg, #FFFFFF, #F5EEE2); }
+.doc-cover.gen { position: relative; aspect-ratio: 21 / 7; background: linear-gradient(160deg, #FFFFFF, #F4F2EC); box-shadow: 0 0 0 1px var(--line); }
+.doc-cover.gen > span { position: absolute; left: clamp(1.4rem, 4vw, 3rem); bottom: clamp(1.2rem, 3vw, 2.4rem); max-width: 70%; font-family: "Playfair Display", Georgia, serif; font-size: clamp(1.5rem, 3.4vw, 2.8rem); line-height: 1.12; color: var(--navy); }
+.doc-cover.gen svg { position: absolute; right: 4%; top: 50%; width: clamp(120px, 22%, 280px); height: auto; translate: 0 -50%; color: var(--teal); opacity: .14; }
+@media (max-width: 760px) { .doc-cover.gen { aspect-ratio: 4 / 3; } .doc-cover.gen > span { max-width: none; right: 1.4rem; } }

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hukuk Meslekleri ve Yapay Zeka — Lexonomi</title>
+<meta name="description" content="Yapay zekâ neden hukukçunun yerini dolduramaz, ama neden kullanılmalı? Hesap makinesi benzetmesi, olasılıksal modeller ve halüsinasyon riski üzerine bir değerlendirme.">
+<link rel="icon" href="../assets/favicon.ico" sizes="any"><link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Inter:wght@600&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css?v=8">
+</head>
+<body data-root="../" data-page="blog">
+<div id="hdr"></div>
+<main>
+  <section class="page-hero doc-hero">
+    <div class="wrap">
+      <p class="crumb"><a href="../index.html">Ana Sayfa</a> / <a href="index.html">Blog</a> / <span>Hukuk Teknolojisi</span></p>
+      <p class="eyebrow"><i></i>Hukuk Teknolojisi</p>
+      <h1 class="h-l" style="max-width:900px">Hukuk Meslekleri ve Yapay Zeka</h1>
+      <p class="doc-meta"><b>Dr. Ömer Faruk BAYRAKCI</b> · <time datetime="2026-11-30">30 Kasım 2026</time></p>
+      <div class="doc-cover gen" aria-hidden="true"><i class="hc-blob b1"></i><i class="hc-blob b2"></i><i class="hc-blob b3"></i><span>Hukuk Meslekleri ve Yapay Zeka</span><svg viewBox="218 122 200 166" fill="none"><circle cx="238" cy="249" r="13" fill="currentColor"/><circle cx="398" cy="250" r="13" fill="currentColor"/><path d="M262 245 C 270 241, 278 236, 285 233 C 320 216, 346 192, 353 162 C 357 143, 349 130, 338 137 C 322 148, 300 192, 293 226 C 288 252, 299 271, 323 275 C 342 279, 362 270, 378 257" stroke="currentColor" stroke-width="13" stroke-linecap="round"/></svg></div>
+    </div>
+  </section>
+  <section class="sec" style="padding-top:1rem">
+    <div class="wrap doc-layout">
+      <article class="prose">
+<h2 id="1-giris">1. Giriş</h2>
+<p>Yapay zekanın hukuk mesleği üzerindeki etkisine ilişkin tartışmalar çoğunlukla iki uç arasında gidip gelmektedir. Bir yanda yapay zekanın kısa vadede avukatın, hatta hakimin yerini alacağını öngören kaygılı yaklaşımlar; diğer yanda ise bu teknolojiyi mesleğin özüne yabancı ve güvenilmez bir unsur olarak gören tutumlar bulunmaktadır.</p>
+<p>Bana kalırsa, yapay zeka son derece gelişmiş bir hesap makinesine benzemektedir. Bir hukukçunun yerini dolduramaz; ancak hesap makinesi varken elle toplama yapmanın anlamı olmadığı gibi, yapay zekanın sunduğu imkanlardan yararlanmamanın da emek israfı olduğu düşüncesindeyim.</p>
+<h2 id="2-hesap-makinesi-benzetmesi">2. Hesap Makinesi Benzetmesi</h2>
+<p>Hesap makinesi, matematikçinin ya da muhasebecinin yerini almamış; onları mekanik işlem yükünden kurtararak asıl uzmanlık gerektiren işlere odaklanmalarını sağlamıştır. Hangi işlemin yapılacağına, hangi verinin kullanılacağına ve sonucun neyi ifade ettiğine karar veren yine insandır. Hesap makinesi yalnızca bu kararın uygulanmasını hızlandırır.</p>
+<p>Benzer bir işlev bölümü yapay zeka ile hukukçu arasında da kurulabilir. Çok uzun belgelerin özetlenmesi, sözleşmelerdeki belirli hükümlerin tespiti, içtihat ve mevzuat taramasının ilk aşaması ve standart metinlerin ilk taslağının hazırlanması, hukukçunun zamanının önemli bir kısmını alan, ancak özgün hukuki muhakeme gerektirmeyen işlerdir. Bu işlerin kontrollü bir şekilde yapay zekaya devredilmesi, hukukçunun zamanını olayı değerlendirmesine, strateji geliştirmesine, muhakeme yapmasına ve iletişime ayırmasına imkan tanır.</p>
+<p>Hukuk mesleğinin tarihi de bu benzetmeyi destekler niteliktedir. Daktilo, bilgisayar, elektronik içtihat veri tabanları ve UYAP gibi araçlar, her biri kendi döneminde mesleğin icra biçimini değiştirmiş; ancak hiçbiri hukukçunun yerini almamıştır. Bugün içtihat araştırmasını yalnızca basılı kararlar üzerinden yapmakta ısrar eden bir hukukçu, özenli değil, verimsiz olarak değerlendirilecektir.</p>
+<h2 id="3-deterministik-degil-olasiliksal-model">3. Deterministik Değil Olasılıksal Model</h2>
+<p>Hesap makinesi benzetmesi açıklayıcı olmakla birlikte, iki araç arasında göz ardı edilmemesi gereken temel bir fark bulunmaktadır. Hesap makinesi deterministiktir: Aynı girdiye her zaman aynı ve doğru çıktıyı verir. Büyük dil modelleri ise olasılıksaldır: Eğitim verilerinden öğrendikleri örüntülere dayanarak en olası metni üretirler. Bu nedenle aynı soruya farklı zamanlarda farklı cevaplar verebilir ve kendinden emin bir dille yanlış bilgi üretebilirler.</p>
+<p>Literatürde “halüsinasyon” olarak adlandırılan bu durum, hukuk alanında özellikle ciddi sonuçlar doğurabilmektedir. Mevcut olmayan içtihatlara atıf yapılan dilekçelerin mahkemelere sunulması ve bu nedenle avukatlar hakkında yaptırım uygulanması, farklı ülkelerde karşılaşılan somut örneklerdir. Amerika Birleşik Devletleri'nde 2023 yılında görülen Mata v. Avianca davası, bu riskin en çok bilinen örneğidir. Türkiye Barolar Birliği'nin Tavsiye Rehberi de aynı riske dikkat çekmekte ve yapay zeka çıktılarının resmî ve güvenilir kaynaklardan doğrulanmasını öngörmektedir.</p>
+<p>Bu fark, benzetmenin terk edilmesini değil, daha dürüst bir biçimde ifade edilmesini gerektirir. Yapay zekâ, sonucunun her zaman kontrol edilmesi gereken bir hesap makinesi gibidir. Hesap makinesinde doğrulama ihtiyacı yalnızca girdi hatalarıyla sınırlıyken, yapay zekâda çıktının kendisi de denetime tabidir. Bu durum, hukukçunun rolünü azaltmamakta; aksine, çıktıyı denetleyecek yetkinliğe sahip tek kişi olarak hukukçuyu sürecin merkezine yerleştirmektedir.</p>
+<p>Benzetmenin ikinci sınırı, yapay zekanın yalnızca sayılarla değil, anlamla çalışmasıdır. Hesap makinesi bir sonucu yorumlamaz; yapay zeka ise bir sözleşme hükmünü yorumlar gibi görünen metinler üretebilir. Bu görünüm, aracın kapasitesinin olduğundan fazla algılanmasına ve kullanıcının eleştirel mesafesini kaybetmesine yol açabilir. Hesap makinesi benzetmesinin asıl değeri de tam bu noktada ortaya çıkmaktadır: Aracı araç olarak görmek, ona gereğinden fazla önem atfetmeyi de önleyebilir.</p>
+<h2 id="4-yapay-zeka-hukukcunun-yerini-neden-dolduramaz">4. Yapay Zeka Hukukçunun Yerini Neden Dolduramaz?</h2>
+<p>Hukukçunun yapay zekâ tarafından ikame edilemeyeceği görüşü, yalnızca bugünkü teknolojinin teknik yetersizliklerine değil, hukuk mesleğinin niteliğine dayanmaktadır. Bu kapsamda mesleğin dört temel unsuru öne çıkmaktadır.</p>
+<ul><li><strong>Hukuki muhakeme ve takdir:</strong> Hukuk, kuralların moda mod uygulanmasından ibaret değildir. Somut olayın özelliklerinin tespiti, delillerin değerlendirilmesi, menfaatlerin tartılması ve hakkaniyet gibi ölçütlerin uygulanması, değer yargısı içeren bir muhakeme faaliyetidir. Yapay zeka bu muhakemeyi taklit eden metinler üretebilir; ancak muhakemenin sonuçlarına katılan ve onları üstlenen bir özne değildir.</li><li><strong>Sorumluluk:</strong> Hukuki bir görüşün ya da dilekçenin hukuki, mesleki ve disiplin sorumluluğunu üstlenen kişi hukukçudur. TBB'nin Tavsiye Rehberi de bu ilkeyi açıkça benimsemiş; avukatın mesleki sırrı, müvekkilin menfaatini, nihai hukuki muhakemeyi ve mesleki sorumluluğu hiçbir aşamada yapay zekâya devredemeyeceğini vurgulamıştır. Sorumluluğu üstlenemeyen bir aracın, sorumluluğu taşıyan kişinin yerini alması kavramsal olarak mümkün değildir.</li><li><strong>Güven ilişkisi:</strong> Avukat ile müvekkil arasındaki ilişki, teknik bir hizmet alımından öte, sır saklama yükümlülüğüyle korunan bir güven ilişkisidir. Müvekkilin durumunu anlamak, ona gerçekçi seçenekleri açıklamak ve zor kararlarda yol göstermek, insani iletişim becerisi gerektiren işlevlerdir.</li><li><strong>Savunma hakkı ve hukuk devleti:</strong> Avukatlık, Anayasa ile güvence altına alınan hak arama özgürlüğünün ve savunma hakkının temel unsurlarından biridir. Bu işlevin, işleyişi tam olarak açıklanamayan ve hesap verebilirliği sınırlı sistemlere devredilmesi, adil yargılanma hakkı bakımından ciddi sorunlar doğurabilir.</li></ul>
+<h2 id="5-yapay-zeka-araclari-kullanmama">5. Yapay Zeka Araçları Kullanmama</h2>
+<p>Yapay zekanın hukukçunun yerini alamayacağı tespiti, bu aracın mesleki faaliyette kullanılmaması gerektiği şeklinde anlaşılmamalıdır. Aksine, hesap makinesi varken elle toplama yapmakta ısrar etmenin bir erdem değil, kaynakların verimsiz kullanımı olarak değerlendirilmesi muhtemeldir. Aynı değerlendirme, yapay zekaya güvenle devredilebilecek işler bakımından da geçerlidir.</p>
+<p>Yapay zekayı kullanmamanın olumsuz yanları üç düzlemde ortaya çıkmaktadır:</p>
+<ul><li><strong>Zaman ve maliyet:</strong> Yapay zekanın bir insan daha iyi yapabildiği işlere harcanan zaman, hem hukukçunun daha nitelikli işlere ayırabileceği zamandan eksilir.</li><li><strong>Kalite:</strong> Binlerce sayfalık bir dosyada belirli bir hükmün ya da çelişkinin insan dikkatiyle tespit edilmesi, yorgunluk ve zaman kısıtı nedeniyle hataya açıktır. Doğru kullanıldığında yapay zeka, insan denetimini ikame eden değil, onu destekleyen ikinci bir kontrol katmanı işlevi görebilir.</li><li><strong>Mesleki yetkinlik:</strong> Mukayeseli hukukta, teknolojik gelişmelerin mesleki yetkinlik yükümlülüğünün bir parçası olarak değerlendirilmesi eğilimi güçlenmektedir. Amerikan Barolar Birliği'nin 2024 tarihli görüşü, üretken yapay zeka kullanımını yeterlilik, gizlilik, müvekkille iletişim ve makul ücret gibi mevcut meslek kuralları çerçevesinde ele almaktadır. Türkiye'de de TBB Rehberi, staj ve meslek içi eğitimlere yapay zeka okuryazarlığının dahil edilmesini önermektedir.</li></ul>
+<p>Bununla birlikte, “elle toplama” argümanının da açıklanması gerekir. Hesap makinesini kullanan kişinin toplama işlemini bilmesi, sonucun makul olup olmadığını sezebilmesi için gereklidir. Aynı şekilde, yapay zeka çıktısını denetleyebilmek için hukukçunun ilgili alanı bizzat bilmesi zorunludur. Özellikle mesleğin başındaki hukukçular bakımından, temel becerilerin yapay zekaya erken devredilmesi, ileride çıktıları denetleme yetkinliğinin zayıflaması riskini doğurur. Bu nedenle doğru yaklaşım, yapay zekâyı öğrenmenin yerine değil, öğrenilmiş olanı hızlandırmanın aracı olarak konumlandırmaktır.</p>
+<p>Son olarak, aracın nasıl kullanıldığı da kullanılıp kullanılmadığı kadar önemlidir. Müvekkil bilgilerinin üçüncü taraflarla paylaşılması riskini azaltmak için, hassas dosyalarda verinin kurum dışına çıkmadığı yerel veya kapalı sistemlerin tercih edilmesi, “hesap makinesini” güvenle kullanmanın ön koşullarından biridir.</p>
+<h2 id="6-sonuc">6. Sonuç</h2>
+<p>Yapay zekanın “fazla gelişmiş bir hesap makinesi” olarak nitelendirilmesi, bu teknolojinin hukuk mesleğindeki yerini anlamak için bir başlangıç noktası olabilir. Benzetme, yapay zekanın bir özne değil araç olduğunu; kararın, muhakemenin ve sorumluluğun hukukçuda kaldığını anlatmak için kullanılmıştır.</p>
+<p>Lexonomi platformuyla tam da bu noktada bir yandan etik değerlere bağlı diğer yandan hukukçulara güvenle kullanabileceği bir “hesap makinesi” geliştirme arayışlarıyla çalışıyor; yapay zeka ve hukuk mesleğinin geleceğini şekillendiren projeler geliştiriyoruz.</p>
+<p>Faydalı olması temennisiyle…</p>
+      </article>
+      <aside class="doc-toc"><b>İçindekiler</b><nav><a href="#1-giris">1. Giriş</a><a href="#2-hesap-makinesi-benzetmesi">2. Hesap Makinesi Benzetmesi</a><a href="#3-deterministik-degil-olasiliksal-model">3. Deterministik Değil Olasılıksal Model</a><a href="#4-yapay-zeka-hukukcunun-yerini-neden-dolduramaz">4. Yapay Zeka Hukukçunun Yerini Neden Dolduramaz?</a><a href="#5-yapay-zeka-araclari-kullanmama">5. Yapay Zeka Araçları Kullanmama</a><a href="#6-sonuc">6. Sonuç</a></nav><div class="doc-cta"><p>Verileriniz yalnızca şirket sunucularında işlenir.</p><a class="btn btn-primary btn-sm" href="../neden/index.html">Temel ilkelerimiz</a></div></aside>
+    </div>
+  </section>
+</main>
+<div id="ftr"></div>
+<script src="../js/site.js?v=8"></script>
+</body>
+</html>
