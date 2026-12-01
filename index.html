@@ -7,32 +7,24 @@
 <meta name="description" content="Lexonomi; Künye Arama, Kaynak Arama, Hukuki Araştırma ve Belge Geliştirme modüllerini tek çalışma masasında birleştiren hukuk kaynakları analitiği platformudur.">
 <link rel="icon" href="assets/favicon.ico" sizes="any"><link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Inter:wght@600&family=Playfair+Display:ital,wght@0,500;1,500&family=Source+Serif+4:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=4">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Inter:wght@600&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=5">
 </head>
 <body data-root="" data-page="home">
 <div id="hdr"></div>
 
 <main>
-  <!-- Açılış: tam ekran giriş; kaydırınca küçülüp çerçeveye oturur, sonra bölümler açılır (videosuz) -->
+  <!-- Açılış: tam ekran giriş (beyaz zemin, logo renkleriyle geçiş); kaydırınca küçülüp çerçeveye oturur -->
   <section class="hc" id="ust" aria-label="Lexonomi açılış">
     <div class="hc-sticky">
       <div class="hc-media" aria-hidden="true">
-        <div class="hc-text">
-          <p>213 sayılı Vergi Usul Kanunu'nun 353. maddesinin 1. bendinde vergi mükelleflerince verilmesi ve alınması icap</p>
-          <p>eden <mark>fatura</mark>, gider pusulası, müstahsil makbuzu ile serbest meslek makbuzlarının</p>
-          <p>verilmemesi, alınmaması veya düzenlenen bu belgelerde gerçek mahiyetinden farklı</p>
-          <p>meblağlara yer verilmesi halinde; bu belgeleri düzenlemek ve almak zorunda olanların</p>
-          <p>her birine, her bir belge için bu belgelere yazılması gereken meblağın veya</p>
-          <p><mark>farkının</mark> yüzde onu nispetinde <mark>özel usulsüzlük cezası</mark> kesileceği hükme bağlanmıştır.</p>
-          <p>Bu hükme göre cezanın kesilebilmesi için faturanın verilmediği hususunda <mark>somut tespit</mark></p>
-          <p>yapılması gerekir; varsayıma dayalı ceza tesis edilemez. Danıştay 3. Dairesi</p>
-          <p>E.2020/1142 · K.2022/2355 · Danıştay VDDK E.2023/9 · K.2024/534 · VUK m.353</p>
-        </div>
-        <div class="hc-scrim"></div>
+        <i class="hc-blob b1"></i><i class="hc-blob b2"></i><i class="hc-blob b3"></i>
+        <svg class="hc-mark" viewBox="218 122 200 166" fill="none"><circle cx="238" cy="249" r="13" fill="currentColor"/><circle cx="398" cy="250" r="13" fill="currentColor"/><path pathLength="1" d="M262 245 C 270 241, 278 236, 285 233 C 320 216, 346 192, 353 162 C 357 143, 349 130, 338 137 C 322 148, 300 192, 293 226 C 288 252, 299 271, 323 275 C 342 279, 362 270, 378 257" stroke="currentColor" stroke-width="13" stroke-linecap="round"/></svg>
+        <div class="hc-grain"></div>
       </div>
       <div class="hc-copy">
-        <h1 class="hc-title hx-in" style="--d:.2s">Hukuki araştırmada<br>yeni bir yaklaşım.</h1>
+        <p class="eyebrow hx-in" style="--d:.1s;justify-content:center"><i></i>Hukuk Kaynakları Analitiği Platformu</p>
+        <h1 class="hc-title hx-in" style="--d:.25s">Hukuki araştırmada<br><span class="hc-grad">yeni bir yaklaşım.</span></h1>
         <p class="hc-sub hx-in" style="--d:.5s">Aradığınız kararı, gerekçesiyle birlikte bulun. 11 milyonu aşkın karar, 36 hukuk kaynağı.</p>
         <div class="hc-cta hx-in" style="--d:.7s">
           <a class="hc-pill" href="https://app.lexonomi.com/">30 gün ücretsiz deneyin <span aria-hidden="true">→</span></a>
@@ -138,6 +130,59 @@
           <span class="link">Ayrıntılar <svg><use href="#i-arrow"/></svg></span>
         </a>
       </div>
+    </div>
+  </section>
+
+  <!-- Meslek grupları -->
+  <section class="sec" id="meslekler" aria-label="Meslek grupları" data-tabscope>
+    <div class="wrap">
+      <div class="sec-head center rv">
+        <p class="eyebrow"><i></i>Kimler İçin</p>
+        <h2 class="h-l">Her meslek, <span class="accent">kendi araştırma düzeni.</span></h2>
+        <div class="tabs" data-tabs role="tablist" aria-label="Meslek grupları" style="margin:1.2rem 0 0">
+          <button class="on" role="tab" aria-selected="true" data-tab="avukat">Avukat</button><button role="tab" aria-selected="false" data-tab="smmm">Mali Müşavir</button><button role="tab" aria-selected="false" data-tab="bilirkisi">Bilirkişi</button><button role="tab" aria-selected="false" data-tab="kurum">Kurum &amp; Kamu</button>
+        </div>
+      </div>
+      <article class="meslek" data-pane="avukat">
+        <div class="meslek-photo"><img src="assets/meslek-avukat.jpg" alt="Toplantı masasında dosya inceleyen avukatlar" loading="lazy" width="900" height="675"></div>
+        <div>
+          <span class="meslek-tag">Avukatlar</span>
+          <h3>Dosyadan dilekçeye tek masada.</h3>
+          <p>Yerleşik Yargıtay içtihadını sorunuzu cümleyle yazarak bulun, kararı ilgili pasajı işaretli okuyun; atıflı dilekçe taslağını Word ya da UYAP (UDF) olarak indirin. AAÜT ücretini ve istinaf süresini aynı panelde hesaplayın.</p>
+          <div class="meslek-chips"><span>Kaynak Arama</span><span>Belge Geliştirme</span><span>AAÜT &amp; Adli Süre</span></div>
+          <a class="link" href="moduller/index.html#belge">Belge Geliştirme'yi görün <svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <article class="meslek" data-pane="smmm" hidden>
+        <div class="meslek-photo"><img src="assets/meslek-smmm.jpg" alt="Belge üzerinde kalemle çalışan mali müşavir" loading="lazy" width="900" height="675"></div>
+        <div>
+          <span class="meslek-tag">Mali Müşavirler (SMMM)</span>
+          <h3>Vergi uyuşmazlığında Danıştay ne diyor?</h3>
+          <p>Özel usulsüzlük cezası gibi sorularda Danıştay kararlarını tarayan, kaynak gösteren bir rapor alın. Raporda anılan VUK maddesi kararlardan sonra değiştiyse güncel metin ayrıca gösterilir. Kanun, yönetmelik ve tebliğler de aynı aramada.</p>
+          <div class="meslek-chips"><span>Hukuki Araştırma</span><span>Mevzuat</span><span>Değişen Hüküm Uyarısı</span></div>
+          <a class="link" href="moduller/index.html#arastirma">Hukuki Araştırma'yı görün <svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <article class="meslek" data-pane="bilirkisi" hidden>
+        <div class="meslek-photo"><img src="assets/meslek-bilirkisi.jpg" alt="Masada rapor imzalayan bilirkişi" loading="lazy" width="900" height="675"></div>
+        <div>
+          <span class="meslek-tag">Bilirkişiler</span>
+          <h3>Raporunuzu kararlarla destekleyin.</h3>
+          <p>Tespitlerinizin dayandığı yüksek mahkeme kararlarını künyesiyle bulun, kopyaladığınız pasaj künyesiyle gelsin. Faiz ve harç hesabını dönem dönem dökümü ve dayanağıyla alın.</p>
+          <div class="meslek-chips"><span>Künye Arama</span><span>Faiz &amp; Harç</span><span>Künyeli Kopyalama</span></div>
+          <a class="link" href="panel/index.html">Hesap panelini görün <svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <article class="meslek" data-pane="kurum" hidden>
+        <div class="meslek-photo"><img src="assets/meslek-kurum.jpg" alt="Kurum binası" loading="lazy" width="900" height="675"></div>
+        <div>
+          <span class="meslek-tag">Kurumlar ve Kamu</span>
+          <h3>İdari kararlar ve yargı, birlikte.</h3>
+          <p>Kamu İhale Kurulu, Rekabet Kurumu, KVKK ve Sayıştay kararlarını Danıştay içtihadıyla aynı aramada tarayın. Kurumlar ve kamu kuruluşları için ayrı paketlerimiz var.</p>
+          <div class="meslek-chips"><span>14 İdari Kaynak</span><span>Sayıştay</span><span>Kurumsal Paket</span></div>
+          <a class="link" href="iletisim/index.html">Kurumsal paket için iletişim <svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -253,6 +298,6 @@
 </main>
 
 <div id="ftr"></div>
-<script src="js/site.js?v=4"></script>
+<script src="js/site.js?v=5"></script>
 </body>
 </html>
