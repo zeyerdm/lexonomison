@@ -165,25 +165,24 @@
   $$('.faq details').forEach(d => d.addEventListener('toggle', () => { if (d.open) $$('.faq details').forEach(o => { if (o !== d) o.open = false; }); }));
 })();
 
-/* Açılış kaydırma motoru: ekran büyüyüp yerine oturur, sonra sayfa akar */
+
+/* Tam ekran giriş: kaydırınca küçülüp çerçeveye oturur */
 (() => {
-  const hx = document.querySelector('.hx'); if (!hx) return;
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  const copy = document.getElementById('hxCopy');
+  const hc = document.querySelector('.hc'); if (!hc) return;
+  const top = document.getElementById('top');
   const clamp = v => Math.max(0, Math.min(1, v));
-  const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
-  const measure = () => { hx.style.setProperty('--y0', (copy.offsetTop + copy.offsetHeight + 28) + 'px'); };
   let tick = false;
   const run = () => {
     tick = false;
-    const r = hx.getBoundingClientRect(), len = hx.offsetHeight - (innerHeight - 68);
-    const p = clamp(-r.top / len);
-    hx.style.setProperty('--p', p.toFixed(4));
-    hx.style.setProperty('--e', ease(clamp(p / .7)).toFixed(4));
-    hx.style.setProperty('--q', clamp((p - .62) / .25).toFixed(4));
+    const len = hc.offsetHeight - innerHeight;
+    const p = len > 0 ? clamp((scrollY - (hc.offsetTop)) / len) : 0;
+    hc.style.setProperty('--p', p.toFixed(4));
+    hc.style.setProperty('--p2', clamp((p - .45) / .4).toFixed(4));
+    const d = document.getElementById('drawer');
+    if (top) top.classList.toggle('on-hero', p < .12 && (!d || d.hidden));
   };
+  const b = document.getElementById('burger'); if (b) b.addEventListener('click', () => setTimeout(run));
   addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(run); } }, { passive: true });
-  addEventListener('resize', () => { measure(); run(); });
-  measure(); run();
-  if (document.fonts) document.fonts.ready.then(() => { measure(); run(); });
+  addEventListener('resize', run);
+  run();
 })();

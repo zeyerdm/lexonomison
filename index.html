@@ -7,28 +7,53 @@
 <meta name="description" content="Lexonomi; Künye Arama, Kaynak Arama, Hukuki Araştırma ve Belge Geliştirme modüllerini tek çalışma masasında birleştiren hukuk kaynakları analitiği platformudur.">
 <link rel="icon" href="assets/favicon.ico" sizes="any"><link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Inter:wght@600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=3">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Inter:wght@600&family=Playfair+Display:ital,wght@0,500;1,500&family=Source+Serif+4:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css?v=4">
 </head>
 <body data-root="" data-page="home">
 <div id="hdr"></div>
 
 <main>
-  <!-- Açılış: tek ekran; kaydırınca ürün ekranı büyüyerek yerine oturur, sonra sayfa aşağı akar -->
-  <section class="hx" id="ust" aria-label="Lexonomi açılış">
-    <div class="hx-sticky">
-      <div class="wrap hx-copy" id="hxCopy">
-        <p class="eyebrow hx-in" style="--d:.1s"><i></i>Hukuk Kaynakları Analitiği Platformu</p>
-        <h1 class="h-xl hx-in" style="--d:.2s">Aradığınız karar,<br><span class="accent">gerekçesiyle</span> elinizde.</h1>
-        <p class="lead hx-in" style="--d:.35s">Künye Arama, Kaynak Arama, Hukuki Araştırma ve Belge Geliştirme tek çalışma masasında. 11 milyonu aşkın karar, 36 hukuk kaynağı.</p>
-        <div class="hero-cta hx-in" style="--d:.5s">
-          <a class="btn btn-primary" href="https://app.lexonomi.com/">30 gün ücretsiz deneyin</a>
-          <a class="btn btn-outline" href="moduller/index.html">Modülleri keşfedin</a>
+  <!-- Açılış: tam ekran giriş; kaydırınca küçülüp çerçeveye oturur, sonra bölümler açılır (videosuz) -->
+  <section class="hc" id="ust" aria-label="Lexonomi açılış">
+    <div class="hc-sticky">
+      <div class="hc-media" aria-hidden="true">
+        <div class="hc-text">
+          <p>213 sayılı Vergi Usul Kanunu'nun 353. maddesinin 1. bendinde vergi mükelleflerince verilmesi ve alınması icap</p>
+          <p>eden <mark>fatura</mark>, gider pusulası, müstahsil makbuzu ile serbest meslek makbuzlarının</p>
+          <p>verilmemesi, alınmaması veya düzenlenen bu belgelerde gerçek mahiyetinden farklı</p>
+          <p>meblağlara yer verilmesi halinde; bu belgeleri düzenlemek ve almak zorunda olanların</p>
+          <p>her birine, her bir belge için bu belgelere yazılması gereken meblağın veya</p>
+          <p><mark>farkının</mark> yüzde onu nispetinde <mark>özel usulsüzlük cezası</mark> kesileceği hükme bağlanmıştır.</p>
+          <p>Bu hükme göre cezanın kesilebilmesi için faturanın verilmediği hususunda <mark>somut tespit</mark></p>
+          <p>yapılması gerekir; varsayıma dayalı ceza tesis edilemez. Danıştay 3. Dairesi</p>
+          <p>E.2020/1142 · K.2022/2355 · Danıştay VDDK E.2023/9 · K.2024/534 · VUK m.353</p>
         </div>
-        <p class="hero-note hx-in" style="--d:.6s">Kredi kartı gerekmeden · 100 arama, 20 hukuki araştırma, 10 belge geliştirme</p>
+        <div class="hc-scrim"></div>
       </div>
-      <div class="hx-frame" id="hxFrame">
-        <div class="app" role="img" aria-label="Lexonomi Kaynak Arama ekranı">
+      <div class="hc-copy">
+        <h1 class="hc-title hx-in" style="--d:.2s">Hukuki araştırmada<br>yeni bir yaklaşım.</h1>
+        <p class="hc-sub hx-in" style="--d:.5s">Aradığınız kararı, gerekçesiyle birlikte bulun. 11 milyonu aşkın karar, 36 hukuk kaynağı.</p>
+        <div class="hc-cta hx-in" style="--d:.7s">
+          <a class="hc-pill" href="https://app.lexonomi.com/">30 gün ücretsiz deneyin <span aria-hidden="true">→</span></a>
+          <a class="hc-link" href="#urun">Platformu keşfedin</a>
+        </div>
+      </div>
+      <p class="hc-second" aria-hidden="true">Her sonuç, veri tabanımızdaki<br><em>gerçek bir karardır.</em></p>
+      <span class="hc-cue" aria-hidden="true"><i></i>Kaydırın</span>
+    </div>
+  </section>
+
+  <!-- Ürün ekranı -->
+  <section class="sec" id="urun" style="padding-bottom:clamp(2rem,5vw,3.5rem)">
+    <div class="wrap">
+      <div class="sec-head center rv">
+        <p class="eyebrow"><i></i>Hukuk Kaynakları Analitiği Platformu</p>
+        <h2 class="h-l">Aradığınız karar, <span class="accent">gerekçesiyle</span> elinizde.</h2>
+        <p class="lead">Künye Arama, Kaynak Arama, Hukuki Araştırma ve Belge Geliştirme tek çalışma masasında. Her sonuç künyesiyle, tam metniyle açılır.</p>
+      </div>
+      <div class="hero-shot rv" style="margin-top:0">
+        <div class="app" style="border-radius:var(--r-lg)" role="img" aria-label="Lexonomi Kaynak Arama ekranı">
           <div class="app-bar">
             <span class="brand"><svg><use href="#lx"/></svg><span>LEXONOMI</span></span>
             <div class="search"><svg><use href="#i-search"/></svg><span>Fatura düzenlenmemesi halinde özel usulsüzlük cezası hangi şartlarda kesilir?</span></div>
@@ -47,10 +72,7 @@
                 <div class="res on" data-res="0"><b>Danıştay 3. Dairesi</b><span>E.2020/1142 · K.2022/2355</span></div>
                 <div class="res" data-res="1"><b>Danıştay 7. Dairesi</b><span>E.2021/4789 · K.2022/396</span></div>
                 <div class="res" data-res="2"><b>Danıştay VDDK</b><span>E.2023/9 · K.2024/534</span></div>
-                <div class="res hx-more"><b>Danıştay 4. Dairesi</b><span>E.2020/153 · K.2023/4414</span></div>
-                <div class="res hx-more"><b>Danıştay 3. Dairesi</b><span>E.2020/4162 · K.2022/1987</span></div>
               </div>
-              <p class="hx-more" style="font-size:.78rem;color:var(--muted);margin-top:.3rem">27 karar · ilgiye göre sıralandı</p>
             </div>
             <div class="reader">
               <small>Okuma alanı · ilgili pasaj işaretli</small>
@@ -58,11 +80,9 @@
               <span id="rdM" style="font-size:.8rem;color:var(--muted)">E.2020/1142 · K.2022/2355 · T.17.05.2022</span>
               <p id="rdP">… 353. maddenin 1. bendi uyarınca özel usulsüzlük cezası kesilebilmesi için faturanın verilmediği hususunda <mark>somut bilgiler ihtiva eden bir tespit</mark> yapılması gerekir …</p>
               <div class="toast"><svg><use href="#i-bell"/></svg><span><b>Değişen hüküm:</b> VUK m.353 02.08.2024'te değişti (7524 s. K.). Güncel metni ayrıca kontrol edin.</span></div>
-              <div class="hx-more" style="display:grid;gap:.4rem;margin-top:.4rem"><small style="color:var(--muted);letter-spacing:0;text-transform:none">Atıf sekmesi</small><div class="chips" style="flex-wrap:wrap"><span class="chip">213 s. VUK m.353/1</span><span class="chip">Danıştay 4. D. E.2020/153</span><span class="chip">Kopyala</span><span class="chip">PDF</span></div></div>
             </div>
           </div>
         </div>
-        <p class="hx-quote" aria-hidden="true">Her sonuç, veri tabanımızdaki <b>gerçek bir karardır.</b></p>
       </div>
     </div>
   </section>
@@ -233,6 +253,6 @@
 </main>
 
 <div id="ftr"></div>
-<script src="js/site.js?v=3"></script>
+<script src="js/site.js?v=4"></script>
 </body>
 </html>
