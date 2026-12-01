@@ -228,7 +228,7 @@ fs.writeFileSync(path.join(SITE, 'llms.txt'), `# Lexonomi
 
 ## Temel bilgiler
 - Kapsam: 39 hukuk kaynağından oluşan güncel veritabanı — 8 yargı kaynağı (Yargıtay, Danıştay, Anayasa Mahkemesi, Uyuşmazlık Mahkemesi, BAM, BİM, ilk derece mahkemeleri, Sayıştay), 14 idari kaynak (ör. Kamu İhale Kurulu, Rekabet Kurumu, KVKK, RTÜK), 9 mevzuat türü ve 8 uluslararası kaynak (AİHM, ABAD; Almanya, Fransa, İsviçre yüksek mahkemeleri).
-- Her sonuç veri tabanındaki gerçek bir karardır; künyesiyle listelenir ve tam metniyle açılır. Halüsinasyonu engellemek için 3 farklı güvenlik katmanı bulunur.
+- Kararlar künyesiyle listelenir ve tam metniyle açılır; tüm hizmetler Türk hukuk sistematiğine uygun gerekçeli atıflar üzerinden verilir. Halüsinasyonu engellemek için 3 farklı güvenlik katmanı bulunur.
 - Kişisel veriler yalnızca yerel sunucularda işlenir; verileriniz yurtdışına çıkmaz. Yerel sunucularda çalışan yerel yapay zekâ kullanılır.
 - TBB'nin yapay zekâ kullanım ilkelerine uygun mimari; bir TÜBİTAK projesi olarak geliştirildi.
 - Deneme: kredi kartı gerekmeden 30 gün ücretsiz — 100 arama, 20 hukuki araştırma, 10 belge düzenleme.
