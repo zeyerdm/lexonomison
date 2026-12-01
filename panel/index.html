@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hesap Paneli — Lexonomi</title>
+<meta name="description" content="Güncel mevzuat ve tarife dayanaklı hesaplayıcılar, duruşma takvimi ve kota takibi tek ekranda.">
+<link rel="icon" href="../assets/favicon.ico" sizes="any"><link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Inter:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css?v=3">
+</head>
+<body data-root="../" data-page="panel">
+<div id="hdr"></div>
+<main>
+  <section class="page-hero center">
+    <div class="wrap">
+      <p class="crumb" style="justify-content:center"><a href="../index.html">Ana Sayfa</a> / <span>Hesap Paneli</span></p>
+      <h1 class="h-xl" style="margin-inline:auto">Hesaplamalar. Ajanda. <span class="accent">Üyelik.</span></h1>
+      <p class="lead">Güncel mevzuat ve tarife dayanaklı hesaplayıcılar, duruşma takvimi ve kota takibi tek ekranda.</p>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:1rem">
+    <div class="wrap-s" data-tabscope>
+      <div class="center"><div class="tabs" data-tabs role="tablist"><button class="on" data-tab="aaut" aria-selected="true">AAÜT</button><button data-tab="faiz">Faiz</button><button data-tab="adli">Adli süre</button><button data-tab="harc">Harç</button></div></div>
+      <div class="panel-card calc rv">
+        <div data-pane="aaut">
+          <div class="calc-grid">
+            <label>Tarife kalemi<select><option>Asliye mahkemeleri</option></select></label>
+            <label>Dava değeri (TL)<input id="aaut" inputmode="numeric" value="2.500.000"></label>
+          </div>
+          <div class="result"><span>Vekâlet ücreti · 2026–2027 AAÜT (RG 3.11.2026, s.33419)</span><strong id="aautOut">374.000,00 TL</strong><small id="aautBd"></small></div>
+        </div>
+        <div data-pane="faiz" hidden>
+          <div class="calc-grid">
+            <label>Anapara (TL)<input value="100.000" readonly></label>
+            <label>Faiz türü<select><option>Adi kanuni faiz</option></select></label>
+            <label>Faiz başlangıcı<input value="01.01.2024" readonly></label>
+            <label>Faiz bitişi<input value="30.12.2024" readonly></label>
+          </div>
+          <div class="result"><span>Toplam alacak</span><strong>117.753,43 TL</strong><small>Anapara 100.000,00 + faiz 17.753,43 (365 gün): 01.01–31.05.2024 %9 = 3.747,95 · 01.06–30.12.2024 %24 = 14.005,48 · Dayanak: 3095 s.K. m.1 · CB Kararı 8485 (RG 21.05.2024/32552)</small></div>
+        </div>
+        <div data-pane="adli" hidden>
+          <div class="calc-grid">
+            <label>Gerekçeli kararın tebliği<input id="sure" type="date" value="2026-08-06"></label>
+            <label>Süre (Hukuk · HMK)<select><option>İstinaf · 2 hafta</option><option>Temyiz · 2 hafta</option><option>Cevap dilekçesi · 2 hafta</option></select></label>
+          </div>
+          <div class="result"><span>Son gün</span><strong id="sureOut">07.09.2026 Pazartesi</strong><small id="sureBd"></small></div>
+          <p style="font-size:.82rem;color:var(--muted);margin-top:.8rem">Önizleme: hafta sonu, adli tatil ve sabit tarihli resmî tatiller hesaba katılır; dinî bayramlar için uygulamadaki hesaplayıcıyı kullanın.</p>
+        </div>
+        <div data-pane="harc" hidden>
+          <div class="calc-grid" style="grid-template-columns:1fr">
+            <label>Dava değeri (TL)<input id="harc" inputmode="numeric" value="1.000.000"></label>
+          </div>
+          <div class="result"><span>Peşin karar ve ilam harcı (1/4)</span><strong id="harcOut">17.077,50 TL</strong><small id="harcBd">1.000.000 × binde 68,31 ÷ 4 · Dayanak: 492 s. Harçlar Kanunu</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt">
+    <div class="wrap split">
+      <div class="split-copy rv">
+        <p class="eyebrow"><i></i>Üyelik ve ajanda</p>
+        <h2 class="h-l">Kotanız ve takviminiz <span class="accent">her an görünür.</span></h2>
+        <p class="lead">Yaklaşan duruşma ve süre hatırlatmaları, 30 günlük paket hakları ve indirilebilir PDF fatura geçmişi.</p>
+      </div>
+      <div class="panel-card rv">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap"><h3 class="h-m" style="font-weight:600">Profesyonel</h3><small style="color:var(--muted)">1 Aralık 2026 · 22 gün kaldı</small></div>
+        <div style="margin:1rem 0 1.2rem">
+          <div class="usage" style="--u:.46"><span>Arama</span><i></i><small>6.900 / 15.000</small></div>
+          <div class="usage" style="--u:.31"><span>Araştırma</span><i></i><small>310 / 1.000</small></div>
+          <div class="usage" style="--u:.24"><span>Belge</span><i></i><small>36 / 150</small></div>
+        </div>
+        <div style="display:grid;gap:.5rem">
+          <div class="res"><b>27 Kas · 10:30</b><span>İstanbul 14. İş Mahkemesi · Tanık duruşması</span></div>
+          <div class="res on"><b>29 Kas · 17:00</b><span>İstinaf dilekçesi son günü · E.2024/118</span></div>
+          <div class="res"><b>01 Ara · 14:00</b><span>Arabuluculuk ilk oturum</span></div>
+        </div>
+        <p style="font-size:.82rem;color:var(--muted);margin-top:1rem">Günlük limit her gün 00:00'da (TSİ) yenilenir.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head center rv"><p class="eyebrow"><i></i>Panel Detayları</p><h2 class="h-l">Her hesap, dayanağıyla.</h2><p class="lead">Her hesaplama güncel mevzuat dayanağıyla, her kota şeffaf biçimde sunulur.</p></div>
+      <div class="apps">
+        <div class="app-tile rv"><span class="app-icon i-teal"><svg><use href="#i-scale"/></svg></span><h3>2026–2027 AAÜT</h3><p>3 Kasım 2026 tarihli Resmî Gazete (s.33419) dilimleriyle nispi ve maktu vekâlet ücreti, kısmi kabul ve sulh/feragat (%50) hesabı.</p></div>
+        <div class="app-tile rv"><span class="app-icon i-gold"><svg><use href="#i-calc"/></svg></span><h3>Dönemli faiz ve harç</h3><p>3095 s. Kanun ve 8485 s. CB Kararı uyarınca dönemlere ayrılmış kanuni faiz dökümü ile 492 s. Harçlar Kanunu peşin harç.</p></div>
+        <div class="app-tile rv"><span class="app-icon i-navy"><svg><use href="#i-cal"/></svg></span><h3>Adli süre ve tatil</h3><p>HMK m.104 kapsamında adli tatil, hafta sonu ve sabit resmî tatil uzamalarını hesaba katan istinaf, temyiz ve cevap süresi.</p></div>
+        <div class="app-tile rv"><span class="app-icon i-ice"><svg><use href="#i-bell"/></svg></span><h3>Ajanda ve üyelik</h3><p>Duruşma ve süre hatırlatmaları, 30 günlük paket hakları, 00:00 (TSİ) günlük limit yenilemesi ve PDF fatura geçmişi.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="cta-band rv">
+      <h2 class="h-l">Araştırmaya bugün başlayın.</h2>
+      <p class="lead" style="margin:0 auto">Kredi kartı gerekmeden 30 gün ücretsiz: tüm modüllere ve hesap araçlarına erişim.</p>
+      <div class="hero-cta"><a class="btn btn-primary" href="https://app.lexonomi.com/">30 gün ücretsiz deneyin</a><a class="btn btn-outline" href="../paketler/index.html">Paketleri inceleyin</a></div>
+    </div>
+  </section>
+</main>
+<div id="ftr"></div>
+<script src="../js/site.js?v=3"></script>
+<script>
+(() => {
+  const h = document.getElementById('harc'); if (!h) return;
+  const f2 = n => n.toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const run = () => {
+    const v = +h.value.replace(/\D/g, '') || 0; h.value = v ? v.toLocaleString('tr-TR') : '';
+    document.getElementById('harcOut').textContent = f2(v * 0.06831 / 4) + ' TL';
+    document.getElementById('harcBd').textContent = `${v.toLocaleString('tr-TR')} × binde 68,31 ÷ 4 · Dayanak: 492 s. Harçlar Kanunu`;
+  };
+  h.addEventListener('input', run);
+})();
+</script>
+</body>
+</html>

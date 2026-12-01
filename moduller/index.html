@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modüller — Lexonomi</title>
+<meta name="description" content="Künye Arama, Kaynak Arama, Hukuki Araştırma ve Belge Geliştirme modüllerini inceleyin.">
+<link rel="icon" href="../assets/favicon.ico" sizes="any"><link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Inter:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css?v=3">
+</head>
+<body data-root="../" data-page="moduller">
+<div id="hdr"></div>
+<main>
+  <section class="page-hero center">
+    <div class="wrap">
+      <p class="crumb" style="justify-content:center"><a href="../index.html">Ana Sayfa</a> / <span>Modüller</span></p>
+      <h1 class="h-xl" style="margin-inline:auto">Dört modül, <span class="accent">tek masa.</span></h1>
+      <p class="lead">Künye Arama, Kaynak Arama, Hukuki Araştırma ve Belge Geliştirme modüllerini canlı örnekler üzerinden inceleyin.</p>
+      <div class="tabs" style="margin-top:2rem" role="navigation" aria-label="Modüllere git">
+        <a class="btn btn-text btn-sm" href="#kunye">Künye Arama</a><a class="btn btn-text btn-sm" href="#kaynak">Kaynak Arama</a><a class="btn btn-text btn-sm" href="#arastirma">Hukuki Araştırma</a><a class="btn btn-text btn-sm" href="#belge">Belge Geliştirme</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="kunye" style="padding-top:2rem">
+    <div class="wrap split">
+      <div class="split-copy rv">
+        <span class="app-icon i-teal" style="margin-bottom:1.2rem"><svg><use href="#i-book"/></svg></span>
+        <h2 class="h-l">Künye Arama</h2>
+        <p class="lead">Daireyi, esas ve karar numarasını yazın; karar tam metniyle okuma alanında açılır.</p>
+        <ul class="checks">
+          <li>8 yargı kaynağında: AYM ve Sayıştay dahil</li>
+          <li>Daire, esas ve karar numarası, karar tarihiyle arama</li>
+          <li>Atıf sekmesi: kararın atıf yaptığı kararlar, kanun maddeleri ve ona atıf yapan kararlar</li>
+          <li>Kopyalanan parça künyesiyle gelir; kararı PDF olarak indirme</li>
+        </ul>
+      </div>
+      <div class="panel-card rv">
+        <small style="font-size:.74rem;font-weight:600;color:var(--gold);letter-spacing:.06em;text-transform:uppercase">Karar</small>
+        <h3 class="h-m" style="margin:.4rem 0 .3rem;font-weight:600">Yargıtay Hukuk Genel Kurulu</h3>
+        <p style="font-size:.88rem;color:var(--muted)">E.2023/43 · K.2024/68 · T.31.01.2024</p>
+        <div class="chips" style="margin:1rem 0"><span class="chip on">Tam metin</span><span class="chip">Atıf</span><span class="chip">Kopyala</span><span class="chip">PDF</span></div>
+        <p style="line-height:1.75">Hüküm sonucu kısmında taraflara yüklenen borç ve tanınan haklar <mark>açıkça gösterilmelidir</mark>. Davacı yemin deliline dayanmışsa karşı tarafa yemin teklif etme hakkı hatırlatılmadan karar verilemez.</p>
+        <p style="font-size:.82rem;color:var(--muted);margin-top:1rem">Atıf: 6100 s. HMK m.297, m.294 · Yargıtay 1. HD E.2020/522</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt" id="kaynak">
+    <div class="wrap split rev">
+      <div class="split-copy rv">
+        <span class="app-icon i-navy" style="margin-bottom:1.2rem"><svg><use href="#i-search"/></svg></span>
+        <h2 class="h-l">Kaynak Arama</h2>
+        <p class="lead">Sorunuzu cümleyle yazın; arama kelimeye değil anlama bakar, aynı meseleyi başka sözcüklerle anlatan kararlar da bulunur.</p>
+        <ul class="checks">
+          <li>Güncel sekmesinde son 5 yılın kararları</li>
+          <li>Kelime sekmesinde sorudaki kelimelerin geçtiği kararlar</li>
+          <li>Karar, soruyla ilgili pasajda işaretli açılır; kararın içinde arama</li>
+          <li>Kopyalanan parça künyesiyle gelir</li>
+        </ul>
+      </div>
+      <div class="panel-card rv">
+        <div class="search" style="max-width:none;margin-bottom:1rem"><svg><use href="#i-search"/></svg><span>Fatura düzenlenmemesi halinde özel usulsüzlük cezası hangi şartlarda kesilir?</span></div>
+        <div class="chips"><button class="chip on" data-sort="ilgi">İlgi</button><button class="chip" data-sort="guncel">Güncel</button><button class="chip" data-sort="kelime">Kelime</button></div>
+        <div id="resList" style="display:grid;gap:.55rem;margin:.6rem 0 1rem">
+          <div class="res on" data-res="0"><b>Danıştay 3. Dairesi</b><span>E.2020/1142 · K.2022/2355</span></div>
+          <div class="res" data-res="1"><b>Danıştay 7. Dairesi</b><span>E.2021/4789 · K.2022/396</span></div>
+          <div class="res" data-res="2"><b>Danıştay VDDK</b><span>E.2023/9 · K.2024/534</span></div>
+        </div>
+        <div class="reader" style="padding:0">
+          <h4 id="rdT">Danıştay 3. Dairesi</h4>
+          <span id="rdM" style="font-size:.8rem;color:var(--muted)">E.2020/1142 · K.2022/2355 · T.17.05.2022</span>
+          <p id="rdP">… 353. maddenin 1. bendi uyarınca özel usulsüzlük cezası kesilebilmesi için faturanın verilmediği hususunda <mark>somut bilgiler ihtiva eden bir tespit</mark> yapılması gerekir …</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="arastirma">
+    <div class="wrap split">
+      <div class="split-copy rv">
+        <span class="app-icon i-gold" style="margin-bottom:1.2rem"><svg><use href="#i-scale"/></svg></span>
+        <h2 class="h-l">Hukuki Araştırma</h2>
+        <p class="lead">Sorunuzla ilgili kararlar taranır ve kaynak gösteren bir rapor yazılır; raporun dayandığı kararlar künyeleriyle gösterilir.</p>
+        <ul class="checks">
+          <li>Dayanak kararlar tek tıkla, ilgili pasaj işaretli açılır</li>
+          <li>Son 5 yılın kararları ve sorudaki kelimelerin geçtiği kararlar ayrıca taranır</li>
+          <li>Kaynak kararlardan sonra değişen kanun maddeleri ayrıca uyarılır</li>
+          <li>Raporu tek tıkla kopyalama</li>
+        </ul>
+      </div>
+      <div class="panel-card rv">
+        <small style="font-size:.74rem;font-weight:600;color:var(--gold);letter-spacing:.06em;text-transform:uppercase">Örnek rapor · 27 aday okundu · 17 karara atıf</small>
+        <p style="margin:1rem 0;line-height:1.8;color:var(--ink)">213 s. VUK m.353/1 uyarınca ceza kesilebilmesi için usulüne uygun somut tespit zorunludur (<a class="link" style="display:inline" href="#kaynak">Danıştay 3. D., E.2020/4162</a>; <a class="link" style="display:inline" href="#kaynak">Danıştay 4. D., E.2020/153</a>).</p>
+        <div class="toast"><svg><use href="#i-bell"/></svg><span><b>Değişen hüküm:</b> VUK m.353 02.08.2024'te değişti (7524 s. K.). Bu maddeyi anan 27 kararın tümü değişiklikten önce verilmiş; güncel metni ayrıca kontrol edin.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt" id="belge">
+    <div class="wrap split rev">
+      <div class="split-copy rv">
+        <span class="app-icon i-ice" style="margin-bottom:1.2rem"><svg><use href="#i-doc"/></svg></span>
+        <h2 class="h-l">Belge Geliştirme</h2>
+        <p class="lead">Belgenizi üretin, iyileştirin, dönüştürün. Önerileri kart kart onaylayın; yalnız onayladığınız öneri metne işlenir.</p>
+        <ul class="checks">
+          <li>Atıf yapılan kararlar ayrı sekmede</li>
+          <li>Her önerinin gerekçesi ve metindeki yeri; sonda Hukuki Risk Notu</li>
+          <li>PDF, Word, UDF ve fotoğraftan düzenlenebilir metne dönüştürme</li>
+          <li>Word (DOCX), PDF ve UYAP (UDF) olarak indirme</li>
+        </ul>
+      </div>
+      <div class="panel-card rv" data-tabscope>
+        <div class="tabs" data-tabs style="margin-bottom:1.2rem"><button class="on" data-tab="uret">Üret</button><button data-tab="iyilestir">İyileştir</button><button data-tab="donustur">Dönüştür</button></div>
+        <div data-pane="uret"><p style="color:var(--ink)">Olay özetini ve talebinizi yazın; karar atıflı dilekçe taslağı hazırlanır. Atıf yapılan kararlar ayrı sekmede listelenir.</p></div>
+        <div data-pane="iyilestir" hidden><div class="mini" style="border-color:rgba(43,122,138,.4)"><small>Öneri 1 / 4 · Gerekçe</small><p style="font-size:.92rem;color:var(--ink)">Talep sonucunda faiz başlangıç tarihi belirtilmemiş; temerrüt tarihinin açıkça yazılması önerilir.</p><div style="display:flex;gap:.5rem;margin-top:.8rem"><span class="btn btn-primary btn-sm">Onayla</span><span class="btn btn-outline btn-sm">Atla</span></div></div></div>
+        <div data-pane="donustur" hidden><p style="color:var(--ink)">PDF, Word, UDF ya da fotoğraf yükleyin; düzenlenebilir metne dönüştürülür.</p></div>
+        <div class="chips" style="margin-top:1.4rem"><span class="chip">Atıf (2)</span><span class="chip on">DOCX</span><span class="chip">PDF</span><span class="chip">UDF</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" style="margin-top:clamp(4rem,8vw,6rem)">
+    <div class="cta-band rv">
+      <h2 class="h-l">Araştırmaya bugün başlayın.</h2>
+      <p class="lead" style="margin:0 auto">Kredi kartı gerekmeden 30 gün ücretsiz: tüm modüllere erişim.</p>
+      <div class="hero-cta"><a class="btn btn-primary" href="https://app.lexonomi.com/">30 gün ücretsiz deneyin</a><a class="btn btn-outline" href="../paketler/index.html">Paketleri inceleyin</a></div>
+    </div>
+  </section>
+</main>
+<div id="ftr"></div>
+<script src="../js/site.js?v=3"></script>
+</body>
+</html>
