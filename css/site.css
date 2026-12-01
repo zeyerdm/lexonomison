@@ -521,3 +521,6 @@ a.post:hover .post-cover img { transform: scale(1.04); }
   background: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='218 122 200 166' fill='none'%3E%3Ccircle cx='238' cy='249' r='13' fill='%23F7F6F2'/%3E%3Ccircle cx='398' cy='250' r='13' fill='%23F7F6F2'/%3E%3Cpath d='M262 245 C 270 241, 278 236, 285 233 C 320 216, 346 192, 353 162 C 357 143, 349 130, 338 137 C 322 148, 300 192, 293 226 C 288 252, 299 271, 323 275 C 342 279, 362 270, 378 257' stroke='%23F7F6F2' stroke-width='13' stroke-linecap='round'/%3E%3C/svg%3E");
   filter: drop-shadow(0 2px 10px rgba(11, 27, 35, .35)); }
 .post-cover::after { width: 22%; right: 5%; bottom: 8%; }
+.doc-cover.light::after, .post-cover.light::after { filter: none; opacity: .22;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='218 122 200 166' fill='none'%3E%3Ccircle cx='238' cy='249' r='13' fill='%232B7A8A'/%3E%3Ccircle cx='398' cy='250' r='13' fill='%232B7A8A'/%3E%3Cpath d='M262 245 C 270 241, 278 236, 285 233 C 320 216, 346 192, 353 162 C 357 143, 349 130, 338 137 C 322 148, 300 192, 293 226 C 288 252, 299 271, 323 275 C 342 279, 362 270, 378 257' stroke='%232B7A8A' stroke-width='13' stroke-linecap='round'/%3E%3C/svg%3E"); }
+.doc-cover.wm-left::after, .post-cover.wm-left::after { right: auto; left: 4%; }

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F2EFE7"/></linearGradient>
+    <radialGradient id="g1" cx=".2" cy=".15" r=".55"><stop offset="0" stop-color="#2B7A8A" stop-opacity=".28"/><stop offset="1" stop-color="#2B7A8A" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx=".85" cy=".9" r=".5"><stop offset="0" stop-color="#C4A879" stop-opacity=".35"/><stop offset="1" stop-color="#C4A879" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g3" cx=".75" cy=".2" r=".45"><stop offset="0" stop-color="#86C6D1" stop-opacity=".35"/><stop offset="1" stop-color="#86C6D1" stop-opacity="0"/></radialGradient>
+    <linearGradient id="calc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1D3B4A"/><stop offset="1" stop-color="#0E2029"/></linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F3EFE6"/></linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="28" stdDeviation="30" flood-color="#142D3A" flood-opacity=".22"/></filter>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#142D3A" fill-opacity=".08"/></pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#g1)"/><rect width="1600" height="900" fill="url(#g3)"/><rect width="1600" height="900" fill="url(#g2)"/>
+  <rect width="1600" height="900" fill="url(#dots)"/>
+
+  <!-- Hesap makinesi -->
+  <g filter="url(#sh)" transform="translate(330 150) rotate(-6)">
+    <rect width="400" height="600" rx="44" fill="url(#calc)"/>
+    <rect x="34" y="38" width="332" height="120" rx="20" fill="#CADCE1"/>
+    <rect x="34" y="38" width="332" height="120" rx="20" fill="#86C6D1" fill-opacity=".25"/>
+    <g fill="#142D3A" fill-opacity=".8"><rect x="210" y="78" width="22" height="46" rx="5"/><rect x="246" y="78" width="22" height="46" rx="5"/><rect x="282" y="78" width="22" height="46" rx="5"/><rect x="318" y="78" width="22" height="46" rx="5"/></g>
+    <g>
+      <rect x="34"  y="190" width="70" height="70" rx="18" fill="#2B3F4A"/><rect x="121" y="190" width="70" height="70" rx="18" fill="#2B3F4A"/><rect x="208" y="190" width="70" height="70" rx="18" fill="#2B3F4A"/><rect x="295" y="190" width="70" height="70" rx="18" fill="#2B7A8A"/>
+      <rect x="34"  y="277" width="70" height="70" rx="18" fill="#2B3F4A"/><rect x="121" y="277" width="70" height="70" rx="18" fill="#2B3F4A"/><rect x="208" y="277" width="70" height="70" rx="18" fill="#2B3F4A"/><rect x="295" y="277" width="70" height="70" rx="18" fill="#2B7A8A"/>
+      <rect x="34"  y="364" width="70" height="70" rx="18" fill="#2B3F4A"/><rect x="121" y="364" width="70" height="70" rx="18" fill="#2B3F4A"/><rect x="208" y="364" width="70" height="70" rx="18" fill="#2B3F4A"/><rect x="295" y="364" width="70" height="157" rx="18" fill="#C4A879"/>
+      <rect x="34"  y="451" width="157" height="70" rx="18" fill="#2B3F4A"/><rect x="208" y="451" width="70" height="70" rx="18" fill="#2B3F4A"/>
+    </g>
+    <g stroke="#CADCE1" stroke-width="7" stroke-linecap="round" opacity=".85">
+      <path d="M318 225h24M330 213v24M318 312h24"/>
+      <path d="M318 436h24M318 452h24" stroke="#142D3A"/>
+    </g>
+  </g>
+
+  <!-- Karar belgesi -->
+  <g filter="url(#sh)" transform="translate(860 170) rotate(4)">
+    <rect width="440" height="560" rx="26" fill="url(#paper)"/>
+    <g transform="translate(40 44) scale(.24)" fill="none"><circle cx="20" cy="127" r="13" fill="#2B7A8A"/><circle cx="180" cy="128" r="13" fill="#2B7A8A"/><path d="M44 123 C 52 119, 60 114, 67 111 C 102 94, 128 70, 135 40 C 139 21, 131 8, 120 15 C 104 26, 82 70, 75 104 C 70 130, 81 149, 105 153 C 124 157, 144 148, 160 135" stroke="#2B7A8A" stroke-width="13" stroke-linecap="round"/></g>
+    <rect x="110" y="66" width="290" height="10" rx="5" fill="#D5DADA"/>
+    <rect x="40" y="114" width="360" height="40" rx="10" fill="#142D3A"/>
+    <rect x="62" y="130" width="150" height="8" rx="4" fill="#C4A879"/><rect x="226" y="130" width="70" height="8" rx="4" fill="#C4A879" fill-opacity=".7"/><rect x="310" y="130" width="70" height="8" rx="4" fill="#C4A879" fill-opacity=".7"/>
+    <g fill="#D5DADA"><rect x="40" y="190" width="360" height="10" rx="5"/><rect x="40" y="218" width="330" height="10" rx="5"/><rect x="40" y="246" width="350" height="10" rx="5"/></g>
+    <g fill="#C4A879" fill-opacity=".6"><rect x="34" y="268" width="372" height="26" rx="8"/><rect x="34" y="296" width="250" height="26" rx="8"/></g>
+    <g fill="#B9C2C3"><rect x="40" y="276" width="350" height="10" rx="5"/><rect x="40" y="304" width="230" height="10" rx="5"/></g>
+    <g fill="#D5DADA"><rect x="40" y="346" width="360" height="10" rx="5"/><rect x="40" y="374" width="300" height="10" rx="5"/><rect x="40" y="402" width="340" height="10" rx="5"/><rect x="40" y="430" width="220" height="10" rx="5"/></g>
+    <circle cx="370" cy="498" r="34" fill="none" stroke="#2B7A8A" stroke-width="5" stroke-opacity=".7"/>
+    <path d="M354 498l11 11 21-22" fill="none" stroke="#2B7A8A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Bağlantı: araç hızlandırır, kararı hukukçu verir -->
+  <g fill="none" stroke="#2B7A8A" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 16" opacity=".7"><path d="M748 420 C 790 380, 820 380, 856 410"/></g>
+  <circle cx="802" cy="392" r="22" fill="#2B7A8A"/>
+  <path d="M792 392h20M804 384l8 8-8 8" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
